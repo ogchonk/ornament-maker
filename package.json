@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "build": "node src/scripts/build.mjs",
-    "test": "node --test tests/unit/",
+    "test": "node --test tests/unit/*.test.mjs",
     "test:e2e": "node tests/e2e/run.mjs",
     "serve": "node src/scripts/serve.mjs"
   },
