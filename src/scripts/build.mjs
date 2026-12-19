@@ -11,5 +11,5 @@ cpSync(`${root}src/app/index.html`, `${dist}/index.html`);
 for (const folder of ['samples', 'made', 'site']) cpSync(`${root}src/app/${folder}`, `${dist}/${folder}`, { recursive: true });
 await build({
   entryPoints: [`${root}src/app/main.js`, `${root}src/app/style.css`], outdir: dist, bundle: true, minify: true, format: 'esm', target: 'es2022',
-  loader: { '.svg': 'text', '.woff2': 'file' }, assetNames: '[name]', legalComments: 'none', logLevel: 'info',
+  loader: { '.svg': 'text', '.woff2': 'file' }, assetNames: '[name]', legalComments: 'linked', logLevel: 'info',
 });

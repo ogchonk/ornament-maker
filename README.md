@@ -2,7 +2,7 @@
 
 Turn an SVG into a 3D Christmas ornament, right in your browser: a round bauble, a star or a tree. Download it as a flat SVG or a 3D GLB model. Nothing is uploaded.
 
-Live: https://ogchonk.github.io/ornament-maker/
+Live: https://robbychoate.com/tools/svg-christmas-ornament-maker/
 
 ## Run it
 
