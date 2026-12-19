@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 300 200" onload="window.__hit=1;parent.__hit=1">
+  <script>window.__hit=1;parent.__hit=1;fetch('http://127.0.0.1:4299/leak-script')</script>
+  <style>@import url('http://127.0.0.1:4299/leak-css'); rect{fill:#259}</style>
+  <rect width="300" height="200"/>
+  <image href="http://127.0.0.1:4299/leak-image.png" width="50" height="50"/>
+  <image xlink:href="http://127.0.0.1:4299/leak-xlink.png" width="50" height="50" onerror="parent.__hit=1"/>
+  <foreignObject width="100" height="100"><img xmlns="http://www.w3.org/1999/xhtml" src="http://127.0.0.1:4299/leak-html.png" onerror="parent.__hit=1"/></foreignObject>
+  <circle cx="150" cy="100" r="40" fill="#fc0"/>
+</svg>

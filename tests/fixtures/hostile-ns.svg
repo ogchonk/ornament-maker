@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" viewBox="0 0 300 200">
+  <metadata><rdf:RDF><rdf:Description rdf:about="">edited in an editor</rdf:Description></rdf:RDF></metadata>
+  <inkscape:perspective id="p" inkscape:vp_x="0 : 100 : 1"/>
+  <rect width="300" height="200" fill="#14573a"/>
+  <circle cx="150" cy="100" r="60" fill="#e3202e"/>
+  <html:iframe src="http://127.0.0.1:4299/leak-iframe" width="100" height="100" onload="window.__hit=1"/>
+  <html:img src="http://127.0.0.1:4299/leak-img" onerror="window.__hit=1"/>
+  <html:object data="http://127.0.0.1:4299/leak-object"/>
+  <html:embed src="http://127.0.0.1:4299/leak-embed"/>
+  <html:meta http-equiv="refresh" content="0;url=http://127.0.0.1:4299/leak-meta"/>
+</svg>

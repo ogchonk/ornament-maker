@@ -1,0 +1,128 @@
+/* Ornament maker. The first screen is the whole tool: the name, and the tool in a framed window whose preview
+   never moves or changes size. Type sizes come only from the scale below (16, 18, 20, 24, 40; display 48/64/80 by width). */
+@font-face { font-family: "Bagel Fat One"; src: url("../../node_modules/@fontsource/bagel-fat-one/files/bagel-fat-one-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url("../../node_modules/@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+:root { --pine: #14352a; --cream: #f8f1e3; --cranberry: #b3202f; --gold: #d9a441;
+  --bg: var(--cream); --fg: var(--pine); --panel: #fffdf8; --line: #cfc6b0; --mute: #4d5f55; --accent: var(--cranberry); --on-accent: #fff; --well: #efe8d6; --on: var(--pine); --on-fg: #fff; --ring: #1559d6;
+  --sky: #1d4a39; --stage: radial-gradient(circle at 50% 40%, #3b7a5f 0%, var(--sky) 75%);
+  --caption: 16px; --small: 18px; --body: 20px; --card: 24px; --display: 64px; }
+@media (max-width: 767px) { :root { --display: 48px; } } @media (min-width: 1280px) { :root { --display: 80px; } }
+* { box-sizing: border-box; min-width: 0; } [hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: var(--body)/1.5 "Schibsted Grotesk", system-ui, sans-serif; overflow-x: clip; }
+p, ul, h1 { margin: 0; } ul { padding: 0; list-style: none; } img, svg { display: block; } button, input { font: inherit; color: inherit; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+:focus-visible, #file:focus-visible + label, .seg input:focus-visible + span { outline: 3px solid var(--ring); outline-offset: 3px; }
+::selection { background: var(--gold); color: var(--pine); }
+
+.first { display: flex; flex-direction: column; min-height: 100dvh; }
+.head { padding: 16px 24px; text-align: center; }
+.big { margin: 0; font: 400 var(--display)/1 "Bagel Fat One", system-ui, sans-serif; color: var(--accent); text-shadow: 0 4px 0 var(--fg); }
+.tag { margin: 12px 0 0; font-size: var(--body); font-weight: 700; color: var(--mute); }
+
+/* The tool: the preview stays in view while the settings scroll. */
+.tool { flex: 1 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 400px; margin: 0 24px 24px; border: 4px solid var(--fg); border-radius: 28px; overflow: clip; background: var(--panel); }
+.view { display: block; align-self: stretch; background: var(--sky); }
+.frame { position: sticky; top: 0; width: 100%; height: max(440px, calc(100svh - 200px)); background: var(--stage); overflow: hidden; }
+#stage { position: absolute; inset: 0; cursor: grab; touch-action: pan-y; } #stage:active { cursor: grabbing; } #stage:focus-visible { outline: 3px solid #fff; outline-offset: -8px; border-radius: 14px; } #stage canvas, #stage #flat { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#flat { object-fit: contain; padding: 24px; } #stage p { position: absolute; inset: 16px 16px auto; padding: 10px 14px; border-radius: 10px; background: var(--panel); font-size: var(--caption); font-weight: 700; text-align: center; }
+#stage.flatmode { display: flex; flex-direction: column; gap: 8px; padding: 16px 16px 0; } #stage.flatmode p { position: static; } #stage.flatmode #flat { position: static; flex: 1 1 0; min-height: 0; padding: 8px 0 16px; }
+.turn { position: absolute; right: 16px; top: 16px; z-index: 2; } .turn button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); cursor: pointer; } .turn svg { width: 24px; height: 24px; } .turn button:hover { border-color: var(--fg); }
+.panel { display: flex; flex-direction: column; gap: 20px; padding: 24px; border-left: 4px solid var(--fg); background: var(--panel); }
+
+/* Upload and the switches */
+.pick { display: grid; } #file { position: absolute; width: 1px; height: 1px; opacity: 0; }
+#file-label { display: grid; place-items: center; min-height: 64px; padding: 8px 24px; border-radius: 14px; background: var(--accent); color: var(--on-accent); font-size: var(--body); font-weight: 800; cursor: pointer; } #file-label:hover { filter: brightness(1.08); }
+.note { font-size: var(--caption); color: var(--mute); } #error:empty, #status:empty { display: none; } #error { padding: 10px 14px; border-radius: 10px; background: #ffe1d6; color: #3a1208; font-size: var(--caption); font-weight: 700; }
+.what { display: grid; gap: 8px; }
+.seg { display: flex; gap: 4px; margin: 0; padding: 4px; border: 1px solid #7d87ad; border-radius: 14px; background: var(--well); }
+.seg label { position: relative; flex: 1 1 0; } .seg input { position: absolute; inset: 0; opacity: 0; cursor: pointer; margin: 0; }
+.seg span { display: grid; place-items: center; min-height: 48px; padding: 6px 4px; white-space: nowrap; border-radius: 10px; font-size: var(--small); font-weight: 700; text-align: center; }
+.seg input:checked + span { background: var(--on); color: var(--on-fg); box-shadow: 0 1px 3px rgb(0 0 0 / .16); }
+#made { display: flex; flex-direction: column; gap: 20px; }
+.color { display: flex; align-items: center; gap: 12px; font-size: var(--small); font-weight: 700; cursor: pointer; } input[type=color] { width: 48px; height: 48px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); cursor: pointer; }
+
+/* Download: says what it is, then two plain choices */
+.keep { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 16px; border-radius: 16px; background: var(--well); }
+.dl { grid-column: 1 / -1; font-size: var(--caption); color: var(--mute); } .dl b { display: block; color: var(--fg); font-size: var(--small); }
+.keep button { display: grid; justify-items: start; min-height: 64px; padding: 8px 16px; border: 0; border-radius: 12px; background: var(--accent); color: var(--on-accent); text-align: left; cursor: pointer; }
+.keep button b { font-size: var(--small); } .keep button span { font-size: var(--caption); opacity: .8; } .keep button:hover { filter: brightness(1.08); } .keep button:disabled { cursor: progress; opacity: .6; }
+
+#drop { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 94%, transparent); color: var(--on-accent); font: 400 var(--display)/1 "Bagel Fat One", system-ui, sans-serif; opacity: 0; visibility: hidden; pointer-events: none; } #drop.on { opacity: 1; visibility: visible; }
+
+/* Phones: the preview holds the top and stays there; the settings scroll underneath. */
+@media (max-width: 900px) {
+  .head { padding: 12px 20px 8px; } .tag { font-size: var(--small); }
+  .first { display: block; min-height: 0; } .tool { display: block; margin: 0; border-width: 4px 0; border-radius: 0; }
+  .view { position: sticky; top: 0; z-index: 5; } .frame { position: relative; height: 46svh; }
+  .panel { border-left: 0; border-top: 4px solid var(--fg); padding: 20px 20px 40px; }
+}
+@media (max-width: 360px) { .seg span { white-space: normal; line-height: 1.15; } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+
+/* The garland where the page opens: small ornaments on a swag of string, still when motion is reduced. */
+.garland { position: relative; display: flex; justify-content: space-between; height: 76px; padding: 10px 16px 0; overflow: hidden; }
+.garland::before { content: ''; position: absolute; inset: 0 -6% auto; height: 40px; border-bottom: 3px solid var(--fg); border-radius: 0 0 50% 50%; }
+.garland li { position: relative; flex: none; width: 24px; height: 24px; margin-top: calc(18px + sin(var(--i) * 0.1083rad) * 18px); border-radius: 50%; background: radial-gradient(circle at 34% 30%, rgb(255 255 255 / .75) 0 10%, transparent 12%), var(--c); box-shadow: inset -3px -4px 0 rgb(0 0 0 / .18), 0 2px 3px rgb(0 0 0 / .2); animation: glow 2.4s ease-in-out calc(var(--i) * -.23s) infinite alternate; }
+.garland li::before { content: ''; position: absolute; left: 8px; top: -6px; width: 8px; height: 7px; border-radius: 2px 2px 0 0; background: var(--gold); }
+@keyframes glow { to { filter: brightness(1.25); } }
+
+/* The sample drawings. */
+.samples { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.samples button { position: relative; box-sizing: border-box; width: 100%; height: 56px; padding: 0; border: 2px solid var(--line); border-radius: 12px; background: var(--well); cursor: pointer; } .samples button:hover { border-color: var(--mute); }
+.samples img { position: absolute; inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; } .samples [aria-pressed=true] { border-color: var(--accent); }
+
+/* After the tool */
+.show, .open, .foot { display: block; }
+.show h2, .open h2 { margin: 0; font: 400 var(--display)/1 "Bagel Fat One", system-ui, sans-serif; color: var(--accent); text-align: center; text-wrap: balance; }
+/* Iced cookie letters. If the picture is missing, its words show in the heading's own type. */
+.show h2 img { width: min(100%, 760px, max(73svh, 300px)); height: auto; margin: 0 auto; }
+/* The finished state is the plain one: heading, then the tree with its ornaments already hung. main.js adds .pin only when motion is welcome and the screen is tall enough, and then the ornaments fall onto the tree as the page scrolls. */
+.pinbox { padding: 96px 40px 0; }
+.fir-wrap { display: grid; justify-items: center; margin-top: 24px; }
+.fir { position: relative; width: min(100%, 520px); aspect-ratio: 600 / 1020; }
+.fir-art { display: block; width: 100%; height: 100%; }
+.sky { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+.sky li { position: absolute; left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); width: calc(var(--w) * 100%); margin-left: calc(var(--w) * -50%); transform-origin: 50% 0; }
+.sky img { display: block; width: 100%; height: auto; filter: drop-shadow(0 3px 3px rgb(6 21 15 / .45)); }
+.show.pin { height: calc(100svh + 90svh); }
+.show.pin .pinbox { position: sticky; top: 0; display: flex; flex-direction: column; height: 100svh; box-sizing: border-box; padding: 40px 20px 12px; overflow: clip; }
+.show.pin .fir-wrap { flex: 1; min-height: 0; margin-top: 8px; container-type: size; place-items: center; }
+.show.pin .fir { width: min(100cqw, 58.8235cqh); }
+.show.pin .sky li { will-change: transform; }
+@media (max-width: 900px) { .pinbox { padding: 64px 20px 0; } }
+/* Short phones: less space on top leaves the tree more of the screen. */
+@media (max-width: 700px) and (max-height: 780px) { .show.pin .pinbox { padding-top: 20px; } }
+
+.open { display: grid; justify-items: center; gap: 32px; margin-top: 96px; padding: 96px 40px; background: var(--fg); color: #fff; } .open h2 { color: #fff; }
+.open ul { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); gap: 40px; font-size: var(--body); } .open b { display: block; margin-bottom: 14px; font: 400 40px/1 "Bagel Fat One", system-ui, sans-serif; color: var(--gold); }
+.gh { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: inherit; font-size: var(--caption); font-weight: 700; text-decoration: none; } .gh svg { width: 20px; height: 20px; } .gh:hover { text-decoration: underline; }
+.open .gh { min-height: 60px; padding: 8px 28px; border-radius: 12px; background: #fff; color: var(--fg); font-size: var(--body); }
+@media (max-width: 1100px) { .open ul { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .open { margin-top: 64px; padding: 72px 20px; } }
+
+/* The footer in this page's dress: cream page, the red display face, white panels with the tool's line and corners, red buttons, and a pine base. "Turn one" turns over to "into many." when the footer comes into view. The forms are not connected yet; main.js checks them and says nothing was sent. */
+.foot { position: relative; display: grid; justify-items: center; gap: 32px; padding: 152px 40px 0; background: var(--bg); color: var(--fg); }
+.foot .face { position: absolute; top: 40px; left: 50%; width: 80px; height: auto; transform: translateX(-50%) rotate(-4deg); }
+.flip-h { margin: 0; font: 400 var(--display)/1 "Bagel Fat One", system-ui, sans-serif; color: var(--accent); text-align: center; }
+.flip { display: inline-grid; perspective: 1400px; } .card { display: grid; transform-style: preserve-3d; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.side { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; white-space: nowrap; } .side.back { transform: rotateX(180deg); }
+.foot.over .card { transform: rotateX(180deg); }
+.mark { position: relative; isolation: isolate; } .mark::before { content: ""; position: absolute; z-index: -1; inset: 18% -4% 4%; border-radius: 10px; background: var(--gold); }
+.lead { max-width: 760px; font-size: var(--body); text-align: center; text-wrap: balance; }
+.ways { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; width: min(100%, 1200px); }
+.way { display: grid; gap: 16px; align-content: start; padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+.way h3 { margin: 0; font: 400 var(--card)/1.1 "Bagel Fat One", system-ui, sans-serif; color: var(--fg); }
+.way p { font-size: var(--caption); } .row { display: grid; gap: 4px; } .row label { font-size: var(--caption); font-weight: 700; }
+.way input, .way textarea { width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--well); font: inherit; font-size: var(--small); color: var(--fg); }
+.way textarea { resize: vertical; } .way [aria-invalid="true"] { border-color: var(--accent); }
+.way button, .go { display: inline-grid; place-items: center; min-height: 48px; padding: 8px 24px; border: 0; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-size: var(--small); font-weight: 800; text-decoration: none; cursor: pointer; }
+.way button { justify-self: start; } .way button:hover, .go:hover { filter: brightness(1.08); }
+.said { font-weight: 700; } .said:empty { display: none; }
+.bni { display: grid; gap: 8px; justify-items: start; padding-bottom: 20px; border-bottom: 1px solid var(--line); } .bni img { width: 72px; height: auto; }
+.pair { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; } .go.alt { background: transparent; color: var(--fg); box-shadow: inset 0 0 0 2px var(--fg); } .go.alt:hover { filter: none; background: var(--gold); }
+.follow { gap: 12px; } .pill { display: inline-grid; place-items: center; justify-self: start; min-height: 48px; padding: 8px 20px; border: 2px solid var(--fg); border-radius: 999px; color: var(--fg); font-size: var(--small); font-weight: 700; text-decoration: none; } .pill:hover { background: var(--gold); }
+.legal { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px; justify-self: stretch; margin: 64px -40px 0; padding: 40px max(40px, calc((100% - 1120px) / 2)); background: var(--fg); color: #fff; }
+.legal p { font-size: var(--caption); } .mark-word { font: 400 40px/.9 "Bagel Fat One", system-ui, sans-serif; color: var(--gold); text-decoration: none; }
+@media (max-width: 1100px) { .ways { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 900px) { .foot { padding: 136px 20px 0; } .legal { margin-inline: -20px; padding: 32px 20px; } .side { white-space: normal; } }
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }

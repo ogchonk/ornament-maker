@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 120">
+  <style>
+    .a { fill: #e3202e } .b { fill: #1a50d8; stroke: #111; stroke-width: 4 }
+    #mid { fill: #f2b700 } svg > .c { opacity: .6 } .a:hover { fill: #000 }
+  </style>
+  <rect class="a" x="10" y="10" width="80" height="100"/>
+  <rect class="b" x="110" y="10" width="80" height="100"/>
+  <circle id="mid" class="c" cx="100" cy="60" r="30"/>
+</svg>

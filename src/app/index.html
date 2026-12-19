@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src blob:; base-uri 'none'; form-action 'none'">
+<title>Ornament maker</title>
+<meta name="description" content="Turn an SVG into a 3D Christmas ornament, free, right in your browser. Nothing is uploaded.">
+<link rel="canonical" href="https://ogchonk.github.io/ornament-maker/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ogchonk.github.io/ornament-maker/">
+<meta property="og:site_name" content="Ornament maker">
+<meta property="og:title" content="Ornament maker">
+<meta property="og:description" content="Turn an SVG into a 3D Christmas ornament, free, right in your browser. Nothing is uploaded.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ornament maker">
+<meta name="twitter:description" content="Turn an SVG into a 3D Christmas ornament, free, right in your browser. Nothing is uploaded.">
+<meta name="theme-color" content="#f8f1e3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='42' y='4' width='16' height='14' rx='3' fill='%23d9a441'/%3E%3Ccircle cx='50' cy='60' r='38' fill='%23b3202f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="first">
+<ul class="garland" aria-hidden="true">
+  <li style="--i:0;--c:#b3202f"></li>
+  <li style="--i:1;--c:#d9a441"></li>
+  <li style="--i:2;--c:#2f8f5b"></li>
+  <li style="--i:3;--c:#f8f1e3"></li>
+  <li style="--i:4;--c:#b3202f"></li>
+  <li style="--i:5;--c:#d9a441"></li>
+  <li style="--i:6;--c:#2f8f5b"></li>
+  <li style="--i:7;--c:#f8f1e3"></li>
+  <li style="--i:8;--c:#b3202f"></li>
+  <li style="--i:9;--c:#d9a441"></li>
+  <li style="--i:10;--c:#2f8f5b"></li>
+  <li style="--i:11;--c:#f8f1e3"></li>
+  <li style="--i:12;--c:#b3202f"></li>
+  <li style="--i:13;--c:#d9a441"></li>
+  <li style="--i:14;--c:#2f8f5b"></li>
+  <li style="--i:15;--c:#f8f1e3"></li>
+  <li style="--i:16;--c:#b3202f"></li>
+  <li style="--i:17;--c:#d9a441"></li>
+  <li style="--i:18;--c:#2f8f5b"></li>
+  <li style="--i:19;--c:#f8f1e3"></li>
+  <li style="--i:20;--c:#b3202f"></li>
+  <li style="--i:21;--c:#d9a441"></li>
+  <li style="--i:22;--c:#2f8f5b"></li>
+  <li style="--i:23;--c:#f8f1e3"></li>
+  <li style="--i:24;--c:#b3202f"></li>
+  <li style="--i:25;--c:#d9a441"></li>
+  <li style="--i:26;--c:#2f8f5b"></li>
+  <li style="--i:27;--c:#f8f1e3"></li>
+  <li style="--i:28;--c:#b3202f"></li>
+  <li style="--i:29;--c:#d9a441"></li>
+</ul>
+<header class="head"><h1 class="big">Ornament maker</h1><p class="tag">Turn any SVG into a 3D Christmas ornament.</p></header>
+<main class="tool">
+<section class="view" aria-label="Preview"><div class="frame">
+<div id="stage" tabindex="0" role="application" aria-label="Round bauble ornament. Arrow keys turn it, Home resets it."></div>
+<div class="turn" id="turn" role="group" aria-label="Turn the ornament"><button type="button" data-turn="0" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+</div></section>
+<section class="panel" aria-label="Make">
+<div class="what" id="what">
+<fieldset class="seg" id="shapes"><legend class="vh">Shape</legend>
+  <label><input type="radio" name="make" value="bauble" checked><span>Bauble</span></label>
+  <label><input type="radio" name="make" value="star"><span>Star</span></label>
+  <label><input type="radio" name="make" value="tree"><span>Tree</span></label>
+</fieldset>
+<fieldset id="finish" class="seg"><legend class="vh">Finish</legend>
+  <label><input type="radio" name="finish" value="shiny" checked><span>Shiny</span></label>
+  <label><input type="radio" name="finish" value="matte"><span>Matte</span></label>
+</fieldset>
+</div>
+<div class="pick"><input type="file" id="file" accept=".svg,image/svg+xml" aria-describedby="private"><label for="file" id="file-label">Upload SVG</label></div>
+<p id="private" class="note">Nothing is uploaded. Your file stays on your device.</p>
+<p id="error" role="alert"></p>
+<ul class="samples" aria-label="Start from a sample">
+  <li><button type="button" data-svg="snowflake" aria-label="Snowflake sample" aria-pressed="false"><img src="samples/snowflake.svg" alt=""></button></li>
+  <li><button type="button" data-svg="holly" aria-label="Holly sample" aria-pressed="false"><img src="samples/holly.svg" alt=""></button></li>
+  <li><button type="button" data-svg="candy-cane" aria-label="Candy cane sample" aria-pressed="false"><img src="samples/candy-cane.svg" alt=""></button></li>
+  <li><button type="button" data-svg="gift" aria-label="Gift sample" aria-pressed="false"><img src="samples/gift.svg" alt=""></button></li>
+  <li><button type="button" data-svg="bell" aria-label="Bell sample" aria-pressed="false"><img src="samples/bell.svg" alt=""></button></li>
+  <li><button type="button" data-svg="stocking" aria-label="Stocking sample" aria-pressed="false"><img src="samples/stocking.svg" alt=""></button></li>
+  <li><button type="button" data-svg="snowman" aria-label="Snowman sample" aria-pressed="false"><img src="samples/snowman.svg" alt=""></button></li>
+  <li><button type="button" data-svg="wreath" aria-label="Wreath sample" aria-pressed="false"><img src="samples/wreath.svg" alt=""></button></li>
+</ul>
+<div id="made" hidden>
+<p id="status" role="status" class="note"></p>
+<label class="color"><input type="color" id="color"><span>Fill color</span></label>
+<div class="keep"><p class="dl">Download <b id="dl-name"></b></p>
+<button type="button" id="svg" disabled><b>Flat drawing</b><span>SVG</span></button><button type="button" id="glb" disabled><b>3D model</b><span>GLB</span></button></div>
+</div>
+</section>
+</main>
+</div>
+<section class="show" aria-labelledby="show-h"><div class="pinbox"><h2 id="show-h"><img src="site/merry-christmas.svg" alt="Merry Christmas" width="1240" height="610" decoding="async"></h2>
+<div class="fir-wrap"><div class="fir"><img class="fir-art" src="site/tree.svg" alt="" width="600" height="1020" decoding="async"><ul class="sky" aria-label="Ornaments made with Ornament maker"></ul></div></div></div></section>
+<section class="open" aria-labelledby="open-h"><h2 id="open-h">Free. Private. Open.</h2>
+<ul><li><b>Free</b> No sign-up, no watermark.</li><li><b>Private</b> Your SVG never leaves your browser.</li><li><b>Open</b> Find it, fork it, f*ck it. Use it to do your thang!</li></ul>
+<a class="gh" href="https://github.com/ogchonk/ornament-maker"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0Z"/></svg>GitHub</a>
+</section>
+<footer class="foot" aria-labelledby="foot-h">
+<img class="face" src="site/face.svg" alt="" width="80" height="80">
+<h2 id="foot-h" class="flip-h"><span class="vh">Turn one into many.</span><span class="flip" aria-hidden="true"><span class="card"><span class="side">Turn <span class="mark">one</span></span><span class="side back">into <span class="mark">many.</span></span></span></span></h2>
+<p class="lead">Shall we connect? Whether you’re ready to work together, have a question or are just waiting for the right opportunity, pick an option below.</p>
+<div class="ways">
+<form class="way" data-connect novalidate aria-labelledby="msg-h">
+<h3 id="msg-h">Message</h3>
+<div class="row"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+<div class="row"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+<div class="row"><label for="f-text">Message</label><textarea id="f-text" name="message" rows="3" required></textarea></div>
+<button type="submit">Send message</button>
+<p class="said" role="status"></p>
+</form>
+<form class="way" data-connect novalidate aria-labelledby="news-h">
+<h3 id="news-h">Newsletter</h3>
+<p>One email when there’s something worth sharing.</p>
+<div class="row"><label for="f-news">Email</label><input id="f-news" name="email" type="email" autocomplete="email" required></div>
+<button type="submit">Sign up</button>
+<p class="said" role="status"></p>
+</form>
+<div class="way follow">
+<div class="bni" role="group" aria-labelledby="bni-h">
+<h3 id="bni-h">Networking</h3>
+<img src="site/bni-wordmark.png" alt="BNI" width="72" height="28">
+<p>Powerhouse Professionals</p>
+<div class="pair"><a class="go" href="https://robbychoate.com/bni">Visit Us</a><a class="go alt" href="https://robbychoate.com/bni#our-chapter">Shop Local</a></div>
+</div>
+<h3>Follow</h3>
+<a class="pill" href="https://www.linkedin.com/in/robbychoate" target="_blank" rel="noopener noreferrer">LinkedIn<span class="vh"> (opens in a new tab)</span></a>
+<a class="pill" href="https://www.instagram.com/chonkshots" target="_blank" rel="noopener noreferrer">Instagram<span class="vh"> (opens in a new tab)</span></a>
+</div>
+</div>
+<div class="legal"><a class="mark-word" href="https://robbychoate.com/">ROBBY<br>CHOATE</a><p>© 2026 Robby Choate · Growth &amp; ecosystem engineering.</p></div>
+</footer>
+<div id="drop" aria-hidden="true"><span>Let go to hang it</span></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
