@@ -1,0 +1,13 @@
+{
+  "bg": null,
+  "box": {
+    "h": 1562,
+    "w": 1368,
+    "x": 340,
+    "y": 243
+  },
+  "color": "#b3202f",
+  "height": 2048,
+  "source": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 400 400\">\n  <g fill=\"none\" stroke=\"#9cc4ec\" stroke-width=\"15\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M200 55v290M74 127l252 146M74 273l252-146\"/>\n    <path d=\"m169 84 31 31 31-31M169 316l31-31 31 31M100 161l42-11-11-42M269 292l-11-42 42-11M100 239l42 11-11 42M269 108l-11 42 42 11\"/>\n  </g>\n  <circle cx=\"200\" cy=\"200\" r=\"19\" fill=\"#9cc4ec\"/>\n</svg>\n",
+  "width": 2048
+}

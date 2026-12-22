@@ -1,6 +1,7 @@
 // Reads an SVG file and paints it onto the picture the bauble wears.
 import { cleanDocument } from './clean.js';
 import { PAGE } from './bauble.js';
+import { starterMetadata } from './starter-metadata.js';
 import { backing, declaredSize, painted } from './layout.js';
 
 export const MAX_BYTES = 10 * 1024 * 1024;
@@ -48,20 +49,27 @@ async function background(doc, view) {
 export async function readArt(file) {
   if (file.size > MAX_BYTES) throw new ArtError('This file is over 10 MB. Simplify it in your drawing app and try again.');
   if (!/\.svg$/i.test(file.name ?? '') && file.type !== 'image/svg+xml') throw new ArtError('Only SVG files work here. PNG and JPG are pictures; choose a file that ends in .svg.');
-  const { doc, size, left } = parse(await file.text()), view = size?.box ?? [0, 0, LONG, LONG];
+  const text = await file.text();
+  const { doc, size, left } = parse(text), view = size?.box ?? [0, 0, LONG, LONG];
   // The cleaned drawing, kept for the SVG download.
   const svgText = new XMLSerializer().serializeToString(doc.documentElement);
   const pic = await render(doc, view);
+  // Only an exact bundled source match can use prepared pixel metadata. Other uploads
+  // and changed samples retain the full inspection path and output resolution.
+  const prepared = starterMetadata(text, pic.width, pic.height);
   let rgba;
-  try { rgba = pic.getContext('2d').getImageData(0, 0, pic.width, pic.height).data; } catch { throw new ArtError('Your browser will not let this page read the SVG. Export it again as a plain SVG.'); }
-  const alpha = new Uint8Array(pic.width * pic.height);
-  for (let i = 0; i < alpha.length; i++) alpha[i] = rgba[i * 4 + 3];
-  const box = painted(alpha, pic.width, pic.height);
+  try { if (!prepared) rgba = pic.getContext('2d').getImageData(0, 0, pic.width, pic.height).data; } catch { throw new ArtError('Your browser will not let this page read the SVG. Export it again as a plain SVG.'); }
+  let box = prepared ? { ...prepared.box } : null;
+  if (!prepared) {
+    const alpha = new Uint8Array(pic.width * pic.height);
+    for (let i = 0; i < alpha.length; i++) alpha[i] = rgba[i * 4 + 3];
+    box = painted(alpha, pic.width, pic.height);
+  }
   if (!box) throw new ArtError('This SVG draws nothing. It may be empty, or its pictures may be linked files that are not inside it.');
   // Small art on a big page is drawn again on its own, so the picture is sharp however little of the page it takes.
   const kx = view[2] / pic.width, ky = view[3] / pic.height;
   const crop = box.w < pic.width * 0.9 && box.h < pic.height * 0.9 ? await render(doc, [view[0] + box.x * kx, view[1] + box.y * ky, box.w * kx, box.h * ky]) : null;
-  return { name: (file.name ?? 'art').replace(/\.svg$/i, ''), pic, crop, box, color: backing(rgba, pic.width, box), svgText, view, left, bg: await background(doc, view) };
+  return { name: (file.name ?? 'art').replace(/\.svg$/i, ''), pic, crop, box, color: prepared?.color ?? backing(rgba, pic.width, box), svgText, view, left, bg: prepared ? prepared.bg : await background(doc, view) };
 }
 
 /** The painted part of the picture, as drawImage's picture and source rectangle: the full-size redraw when there is one. */
