@@ -56,7 +56,10 @@ async function check(name, fn) {
 
 // Servers run in child processes: the synchronous browser calls below would otherwise block an in-process server.
 function startServer(folder) {
-  const child = spawn('node', [join(root, 'src/scripts/serve.mjs'), '0', folder], { stdio: ['ignore', 'pipe', 'inherit'] });
+  const port = execFileSync('ports', ['next'], { cwd: root, encoding: 'utf8' }).trim();
+  assert.match(port, /^\d+$/, 'ports next must return a port number');
+  assert.ok(Number(port) >= 1 && Number(port) <= 65535, 'allocated port must be valid');
+  const child = spawn('node', [join(root, 'src/scripts/serve.mjs'), port, folder], { stdio: ['ignore', 'pipe', 'inherit'] });
   return new Promise((ok, fail) => {
     child.once('error', fail);
     child.stdout.once('data', (d) => ok({ url: String(d).trim(), close: async () => { child.kill(); } }));

@@ -1,3 +1,4 @@
+@import './tree-decorator.css';
 /* Ornament maker. The first screen is the whole tool: the name, and the tool in a framed window whose preview
    never moves or changes size. Type sizes come only from the scale below (16, 18, 20, 24, 40; display 48/64/80 by width). */
 @font-face { font-family: "Bagel Fat One"; src: url("../../node_modules/@fontsource/bagel-fat-one/files/bagel-fat-one-latin-400-normal.woff2") format("woff2"); font-display: swap; }

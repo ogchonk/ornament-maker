@@ -1,0 +1,3137 @@
+[
+  {
+    "id": "icon/acorn",
+    "style": "icon",
+    "label": "Acorn",
+    "asset": "tree/catalog/icon/acorn.glb",
+    "preview": "tree/catalog/icon/acorn.png",
+    "loop": [
+      0,
+      0.8421192063779599,
+      0
+    ],
+    "size": [
+      1.7559660655616114,
+      2,
+      1.7180293380582143
+    ],
+    "scale": 0.325,
+    "file": "acorn"
+  },
+  {
+    "id": "icon/angel",
+    "style": "icon",
+    "label": "Angel",
+    "asset": "tree/catalog/icon/angel.glb",
+    "preview": "tree/catalog/icon/angel.png",
+    "loop": [
+      0,
+      0.8750186182095647,
+      0
+    ],
+    "size": [
+      2,
+      1.897443066614128,
+      1.2479808200874234
+    ],
+    "scale": 0.325,
+    "file": "angel"
+  },
+  {
+    "id": "icon/ball",
+    "style": "icon",
+    "label": "Ball",
+    "asset": "tree/catalog/icon/ball.glb",
+    "preview": "tree/catalog/icon/ball.png",
+    "loop": [
+      0,
+      0.922589975306225,
+      0
+    ],
+    "size": [
+      1.9406764706332766,
+      2,
+      1.9406764706332766
+    ],
+    "scale": 0.325,
+    "file": "ball"
+  },
+  {
+    "id": "icon/bell",
+    "style": "icon",
+    "label": "Bell",
+    "asset": "tree/catalog/icon/bell.glb",
+    "preview": "tree/catalog/icon/bell.png",
+    "loop": [
+      0,
+      0.9178542264245211,
+      0
+    ],
+    "size": [
+      1.9720743350668912,
+      2,
+      1.9720743350668912
+    ],
+    "scale": 0.325,
+    "file": "bell"
+  },
+  {
+    "id": "icon/bow",
+    "style": "icon",
+    "label": "Bow",
+    "asset": "tree/catalog/icon/bow.glb",
+    "preview": "tree/catalog/icon/bow.png",
+    "loop": [
+      0,
+      0.5122947361212172,
+      -0.004488187117450667
+    ],
+    "size": [
+      2,
+      1.6039757308564826,
+      0.36803163522450033
+    ],
+    "scale": 0.325,
+    "file": "bow"
+  },
+  {
+    "id": "icon/candle",
+    "style": "icon",
+    "label": "Candle",
+    "asset": "tree/catalog/icon/candle.glb",
+    "preview": "tree/catalog/icon/candle.png",
+    "loop": [
+      0,
+      0.9183548343825358,
+      0
+    ],
+    "size": [
+      1.1922482795513143,
+      2,
+      1.1922482795513143
+    ],
+    "scale": 0.325,
+    "file": "candle"
+  },
+  {
+    "id": "icon/candy-cane",
+    "style": "icon",
+    "label": "Candy Cane",
+    "asset": "tree/catalog/icon/candy-cane.glb",
+    "preview": "tree/catalog/icon/candy-cane.png",
+    "loop": [
+      -0.13744867033604158,
+      0.9288622924866055,
+      -0.06586054878816736
+    ],
+    "size": [
+      1.193205326432414,
+      2,
+      0.36441452457199885
+    ],
+    "scale": 0.325,
+    "file": "candy-cane"
+  },
+  {
+    "id": "icon/candy",
+    "style": "icon",
+    "label": "Candy",
+    "asset": "tree/catalog/icon/candy.glb",
+    "preview": "tree/catalog/icon/candy.png",
+    "loop": [
+      0,
+      0.37432022063737563,
+      -0.02563759189144304
+    ],
+    "size": [
+      2.0000000000000004,
+      0.9025280886085598,
+      0.725432488959646
+    ],
+    "scale": 0.32499999999999996,
+    "file": "candy"
+  },
+  {
+    "id": "icon/cardinal",
+    "style": "icon",
+    "label": "Cardinal",
+    "asset": "tree/catalog/icon/cardinal.glb",
+    "preview": "tree/catalog/icon/cardinal.png",
+    "loop": [
+      -0.5303065230753673,
+      0.7119893292222708,
+      0
+    ],
+    "size": [
+      2,
+      1.5561626901586565,
+      0.8771568191599952
+    ],
+    "scale": 0.325,
+    "file": "cardinal"
+  },
+  {
+    "id": "icon/christmas-pickle",
+    "style": "icon",
+    "label": "Christmas Pickle",
+    "asset": "tree/catalog/icon/christmas-pickle.glb",
+    "preview": "tree/catalog/icon/christmas-pickle.png",
+    "loop": [
+      0,
+      0.851313123112369,
+      -0.057584490606669314
+    ],
+    "size": [
+      0.6623676430439949,
+      1.9999999999999998,
+      0.5878613121546994
+    ],
+    "scale": 0.32500000000000007,
+    "file": "christmas-pickle"
+  },
+  {
+    "id": "icon/christmas-pudding",
+    "style": "icon",
+    "label": "Christmas Pudding",
+    "asset": "tree/catalog/icon/christmas-pudding.glb",
+    "preview": "tree/catalog/icon/christmas-pudding.png",
+    "loop": [
+      -0.011996504191545715,
+      0.8805345580452608,
+      0
+    ],
+    "size": [
+      1.9999999999999998,
+      1.9454246535850315,
+      1.976007033337059
+    ],
+    "scale": 0.32500000000000007,
+    "file": "christmas-pudding"
+  },
+  {
+    "id": "icon/christmas-tree",
+    "style": "icon",
+    "label": "Christmas Tree",
+    "asset": "tree/catalog/icon/christmas-tree.glb",
+    "preview": "tree/catalog/icon/christmas-tree.png",
+    "loop": [
+      0,
+      0.9278124445479483,
+      0
+    ],
+    "size": [
+      1.7721235911887019,
+      2,
+      1.7721235911887019
+    ],
+    "scale": 0.325,
+    "file": "christmas-tree"
+  },
+  {
+    "id": "icon/cross",
+    "style": "icon",
+    "label": "Cross",
+    "asset": "tree/catalog/icon/cross.glb",
+    "preview": "tree/catalog/icon/cross.png",
+    "loop": [
+      0,
+      0.9233403206817887,
+      -0.029571220357317303
+    ],
+    "size": [
+      1.3583853275965325,
+      2,
+      0.3143761721709616
+    ],
+    "scale": 0.325,
+    "file": "cross"
+  },
+  {
+    "id": "icon/cupcake",
+    "style": "icon",
+    "label": "Cupcake",
+    "asset": "tree/catalog/icon/cupcake.glb",
+    "preview": "tree/catalog/icon/cupcake.png",
+    "loop": [
+      0,
+      0.9073433717133579,
+      0
+    ],
+    "size": [
+      1.600743809834307,
+      2,
+      1.600743809834307
+    ],
+    "scale": 0.325,
+    "file": "cupcake"
+  },
+  {
+    "id": "icon/drum",
+    "style": "icon",
+    "label": "Drum",
+    "asset": "tree/catalog/icon/drum.glb",
+    "preview": "tree/catalog/icon/drum.png",
+    "loop": [
+      0,
+      0.5258785268716075,
+      0
+    ],
+    "size": [
+      1.7638819669945756,
+      2,
+      1.7638819669945756
+    ],
+    "scale": 0.325,
+    "file": "drum"
+  },
+  {
+    "id": "icon/finial",
+    "style": "icon",
+    "label": "Finial",
+    "asset": "tree/catalog/icon/finial.glb",
+    "preview": "tree/catalog/icon/finial.png",
+    "loop": [
+      0,
+      0.930733125692665,
+      0
+    ],
+    "size": [
+      1.1965136088933508,
+      2,
+      1.1965136088933508
+    ],
+    "scale": 0.325,
+    "file": "finial"
+  },
+  {
+    "id": "icon/foam-finger",
+    "style": "icon",
+    "label": "Foam Finger",
+    "asset": "tree/catalog/icon/foam-finger.glb",
+    "preview": "tree/catalog/icon/foam-finger.png",
+    "loop": [
+      0.3515291558321641,
+      0.9333350418105077,
+      -0.011681943580857345
+    ],
+    "size": [
+      1.212101730657751,
+      2,
+      0.2959425552417624
+    ],
+    "scale": 0.325,
+    "file": "foam-finger"
+  },
+  {
+    "id": "icon/football-helmet",
+    "style": "icon",
+    "label": "Football Helmet",
+    "asset": "tree/catalog/icon/football-helmet.glb",
+    "preview": "tree/catalog/icon/football-helmet.png",
+    "loop": [
+      0.009163152680206316,
+      0.9231276191726061,
+      0
+    ],
+    "size": [
+      2,
+      1.9895804521472014,
+      1.3813469007599992
+    ],
+    "scale": 0.325,
+    "file": "football-helmet"
+  },
+  {
+    "id": "icon/gift-box",
+    "style": "icon",
+    "label": "Gift Box",
+    "asset": "tree/catalog/icon/gift-box.glb",
+    "preview": "tree/catalog/icon/gift-box.png",
+    "loop": [
+      0,
+      0.8038679347350188,
+      0
+    ],
+    "size": [
+      1.6967210570650961,
+      2,
+      1.6967210570650961
+    ],
+    "scale": 0.325,
+    "file": "gift-box"
+  },
+  {
+    "id": "icon/gingerbread-cookie",
+    "style": "icon",
+    "label": "Gingerbread Cookie",
+    "asset": "tree/catalog/icon/gingerbread-cookie.glb",
+    "preview": "tree/catalog/icon/gingerbread-cookie.png",
+    "loop": [
+      0,
+      0.9207994046469701,
+      -0.06338854004404443
+    ],
+    "size": [
+      1.8504811220105688,
+      2,
+      0.3349562007994148
+    ],
+    "scale": 0.325,
+    "file": "gingerbread-cookie"
+  },
+  {
+    "id": "icon/gingerbread-house",
+    "style": "icon",
+    "label": "Gingerbread House",
+    "asset": "tree/catalog/icon/gingerbread-house.glb",
+    "preview": "tree/catalog/icon/gingerbread-house.png",
+    "loop": [
+      0,
+      0.9159383249540138,
+      0
+    ],
+    "size": [
+      1.9640577514272715,
+      2,
+      1.3956979209868214
+    ],
+    "scale": 0.325,
+    "file": "gingerbread-house"
+  },
+  {
+    "id": "icon/gingerbread-person",
+    "style": "icon",
+    "label": "Gingerbread Person",
+    "asset": "tree/catalog/icon/gingerbread-person.glb",
+    "preview": "tree/catalog/icon/gingerbread-person.png",
+    "loop": [
+      0,
+      0.9261167160523385,
+      -0.08005460360914092
+    ],
+    "size": [
+      1.767438394208322,
+      2,
+      0.47514890594867265
+    ],
+    "scale": 0.325,
+    "file": "gingerbread-person"
+  },
+  {
+    "id": "icon/heart",
+    "style": "icon",
+    "label": "Heart",
+    "asset": "tree/catalog/icon/heart.glb",
+    "preview": "tree/catalog/icon/heart.png",
+    "loop": [
+      0,
+      0.8039313795577245,
+      -0.05144196001905392
+    ],
+    "size": [
+      2,
+      1.9423406835090642,
+      0.5772260729051624
+    ],
+    "scale": 0.325,
+    "file": "heart"
+  },
+  {
+    "id": "icon/holly-leaf",
+    "style": "icon",
+    "label": "Holly Leaf",
+    "asset": "tree/catalog/icon/holly-leaf.glb",
+    "preview": "tree/catalog/icon/holly-leaf.png",
+    "loop": [
+      0,
+      0.8347242533252351,
+      -0.06822029123931006
+    ],
+    "size": [
+      2,
+      1.853801964252396,
+      0.38949584943739735
+    ],
+    "scale": 0.325,
+    "file": "holly-leaf"
+  },
+  {
+    "id": "icon/holly",
+    "style": "icon",
+    "label": "Holly",
+    "asset": "tree/catalog/icon/holly.glb",
+    "preview": "tree/catalog/icon/holly.png",
+    "loop": [
+      -0.7480857839221005,
+      0.1748307294523201,
+      -0.05060068048909498
+    ],
+    "size": [
+      1.8479364458273368,
+      2,
+      0.29535169021473484
+    ],
+    "scale": 0.325,
+    "file": "holly"
+  },
+  {
+    "id": "icon/ice-skate",
+    "style": "icon",
+    "label": "Ice Skate",
+    "asset": "tree/catalog/icon/ice-skate.glb",
+    "preview": "tree/catalog/icon/ice-skate.png",
+    "loop": [
+      -0.37379259600553455,
+      0.877651541811993,
+      -0.02398269098761071
+    ],
+    "size": [
+      2,
+      1.9419319682867422,
+      0.767445828631619
+    ],
+    "scale": 0.325,
+    "file": "ice-skate"
+  },
+  {
+    "id": "icon/icicle",
+    "style": "icon",
+    "label": "Icicle",
+    "asset": "tree/catalog/icon/icicle.glb",
+    "preview": "tree/catalog/icon/icicle.png",
+    "loop": [
+      0,
+      0.9276599311502544,
+      0
+    ],
+    "size": [
+      0.7598903744262498,
+      2,
+      0.7598903744262498
+    ],
+    "scale": 0.325,
+    "file": "icicle"
+  },
+  {
+    "id": "icon/lantern",
+    "style": "icon",
+    "label": "Lantern",
+    "asset": "tree/catalog/icon/lantern.glb",
+    "preview": "tree/catalog/icon/lantern.png",
+    "loop": [
+      0,
+      0.7362053063399235,
+      0
+    ],
+    "size": [
+      2,
+      1.6191459918067541,
+      2
+    ],
+    "scale": 0.325,
+    "file": "lantern"
+  },
+  {
+    "id": "icon/lollipop",
+    "style": "icon",
+    "label": "Lollipop",
+    "asset": "tree/catalog/icon/lollipop.glb",
+    "preview": "tree/catalog/icon/lollipop.png",
+    "loop": [
+      0,
+      0.9307331256091437,
+      -0.02548956016816717
+    ],
+    "size": [
+      1.2542482183116899,
+      2,
+      0.21281760750881806
+    ],
+    "scale": 0.325,
+    "file": "lollipop"
+  },
+  {
+    "id": "icon/mitten",
+    "style": "icon",
+    "label": "Mitten",
+    "asset": "tree/catalog/icon/mitten.glb",
+    "preview": "tree/catalog/icon/mitten.png",
+    "loop": [
+      0.060685845976048654,
+      0.9201721362278186,
+      -1.3896352984987814e-08
+    ],
+    "size": [
+      1.4759463810249387,
+      2,
+      0.5548782342483325
+    ],
+    "scale": 0.325,
+    "file": "mitten"
+  },
+  {
+    "id": "icon/nutcracker",
+    "style": "icon",
+    "label": "Nutcracker",
+    "asset": "tree/catalog/icon/nutcracker.glb",
+    "preview": "tree/catalog/icon/nutcracker.png",
+    "loop": [
+      0,
+      0.927736268228406,
+      0
+    ],
+    "size": [
+      1.0437785438654723,
+      2,
+      0.8019923064754012
+    ],
+    "scale": 0.325,
+    "file": "nutcracker"
+  },
+  {
+    "id": "icon/onion-dome",
+    "style": "icon",
+    "label": "Onion Dome",
+    "asset": "tree/catalog/icon/onion-dome.glb",
+    "preview": "tree/catalog/icon/onion-dome.png",
+    "loop": [
+      0,
+      0.9279643158542018,
+      0
+    ],
+    "size": [
+      1.5102036297643269,
+      2,
+      1.5102036297643269
+    ],
+    "scale": 0.325,
+    "file": "onion-dome"
+  },
+  {
+    "id": "icon/owl",
+    "style": "icon",
+    "label": "Owl",
+    "asset": "tree/catalog/icon/owl.glb",
+    "preview": "tree/catalog/icon/owl.png",
+    "loop": [
+      0,
+      0.912209694961156,
+      -0.04464411619216371
+    ],
+    "size": [
+      1.5881158165576168,
+      2,
+      1.551651979701747
+    ],
+    "scale": 0.325,
+    "file": "owl"
+  },
+  {
+    "id": "icon/penguin",
+    "style": "icon",
+    "label": "Penguin",
+    "asset": "tree/catalog/icon/penguin.glb",
+    "preview": "tree/catalog/icon/penguin.png",
+    "loop": [
+      0,
+      0.9218215441648616,
+      -0.0194558965219392
+    ],
+    "size": [
+      1.25466135881664,
+      2,
+      1.1446254560122817
+    ],
+    "scale": 0.325,
+    "file": "penguin"
+  },
+  {
+    "id": "icon/pennant-hand",
+    "style": "icon",
+    "label": "Pennant Hand",
+    "asset": "tree/catalog/icon/pennant-hand.glb",
+    "preview": "tree/catalog/icon/pennant-hand.png",
+    "loop": [
+      -0.031620070119753485,
+      0.9338575099539381,
+      -5.757008553902709e-09
+    ],
+    "size": [
+      1.8171609709382524,
+      2,
+      0.29748665831263965
+    ],
+    "scale": 0.325,
+    "file": "pennant-hand"
+  },
+  {
+    "id": "icon/pinecone",
+    "style": "icon",
+    "label": "Pinecone",
+    "asset": "tree/catalog/icon/pinecone.glb",
+    "preview": "tree/catalog/icon/pinecone.png",
+    "loop": [
+      0.004853325406724604,
+      0.9236259775400679,
+      -0.004859194228678719
+    ],
+    "size": [
+      1.5850407497300179,
+      2,
+      1.5847686936841656
+    ],
+    "scale": 0.325,
+    "file": "pinecone"
+  },
+  {
+    "id": "icon/poinsettia",
+    "style": "icon",
+    "label": "Poinsettia",
+    "asset": "tree/catalog/icon/poinsettia.glb",
+    "preview": "tree/catalog/icon/poinsettia.png",
+    "loop": [
+      0,
+      0.9253229479895572,
+      -0.027118985089232515
+    ],
+    "size": [
+      1.8270983372600889,
+      2.0000000000000004,
+      0.28978473413317773
+    ],
+    "scale": 0.32499999999999996,
+    "file": "poinsettia"
+  },
+  {
+    "id": "icon/polar-bear",
+    "style": "icon",
+    "label": "Polar Bear",
+    "asset": "tree/catalog/icon/polar-bear.glb",
+    "preview": "tree/catalog/icon/polar-bear.png",
+    "loop": [
+      0,
+      0.9205697417681642,
+      0
+    ],
+    "size": [
+      1.3986658044056266,
+      2,
+      1.3986658044056266
+    ],
+    "scale": 0.325,
+    "file": "polar-bear"
+  },
+  {
+    "id": "icon/reindeer",
+    "style": "icon",
+    "label": "Reindeer",
+    "asset": "tree/catalog/icon/reindeer.glb",
+    "preview": "tree/catalog/icon/reindeer.png",
+    "loop": [
+      0.635066792429135,
+      0.5792333927854427,
+      0
+    ],
+    "size": [
+      2,
+      1.736230579070219,
+      0.6263794158048942
+    ],
+    "scale": 0.325,
+    "file": "reindeer"
+  },
+  {
+    "id": "icon/rocking-horse",
+    "style": "icon",
+    "label": "Rocking Horse",
+    "asset": "tree/catalog/icon/rocking-horse.glb",
+    "preview": "tree/catalog/icon/rocking-horse.png",
+    "loop": [
+      0.018095964365429124,
+      0.40212976874432493,
+      0
+    ],
+    "size": [
+      2,
+      1.41316077557254,
+      0.4882625524777668
+    ],
+    "scale": 0.325,
+    "file": "rocking-horse"
+  },
+  {
+    "id": "icon/santa",
+    "style": "icon",
+    "label": "Santa",
+    "asset": "tree/catalog/icon/santa.glb",
+    "preview": "tree/catalog/icon/santa.png",
+    "loop": [
+      0.08343882410832915,
+      0.9088668682422159,
+      0.030463283652699614
+    ],
+    "size": [
+      1.6292617214422018,
+      1.9999999999999996,
+      1.1945999099243019
+    ],
+    "scale": 0.32500000000000007,
+    "file": "santa"
+  },
+  {
+    "id": "icon/sleigh",
+    "style": "icon",
+    "label": "Sleigh",
+    "asset": "tree/catalog/icon/sleigh.glb",
+    "preview": "tree/catalog/icon/sleigh.png",
+    "loop": [
+      -0.5433585969073614,
+      0.5058808776947749,
+      0
+    ],
+    "size": [
+      2,
+      1.1546014960215862,
+      0.7571674255751341
+    ],
+    "scale": 0.325,
+    "file": "sleigh"
+  },
+  {
+    "id": "icon/snow-globe",
+    "style": "icon",
+    "label": "Snow Globe",
+    "asset": "tree/catalog/icon/snow-globe.glb",
+    "preview": "tree/catalog/icon/snow-globe.png",
+    "loop": [
+      0,
+      0.9200597650585137,
+      0
+    ],
+    "size": [
+      1.5324628032513592,
+      2,
+      1.5324628032513592
+    ],
+    "scale": 0.325,
+    "file": "snow-globe"
+  },
+  {
+    "id": "icon/snowflake",
+    "style": "icon",
+    "label": "Snowflake",
+    "asset": "tree/catalog/icon/snowflake.glb",
+    "preview": "tree/catalog/icon/snowflake.png",
+    "loop": [
+      -5.551115123125783e-17,
+      0.9248001375068419,
+      0
+    ],
+    "size": [
+      1.6860271539726042,
+      2,
+      0.16234735898321934
+    ],
+    "scale": 0.325,
+    "file": "snowflake"
+  },
+  {
+    "id": "icon/snowman",
+    "style": "icon",
+    "label": "Snowman",
+    "asset": "tree/catalog/icon/snowman.glb",
+    "preview": "tree/catalog/icon/snowman.png",
+    "loop": [
+      0,
+      0.9287141883560887,
+      -0.04300752792910305
+    ],
+    "size": [
+      0.9938592919509539,
+      2,
+      1.07987434780916
+    ],
+    "scale": 0.325,
+    "file": "snowman"
+  },
+  {
+    "id": "icon/sparkle",
+    "style": "icon",
+    "label": "Sparkle",
+    "asset": "tree/catalog/icon/sparkle.glb",
+    "preview": "tree/catalog/icon/sparkle.png",
+    "loop": [
+      0,
+      0.9310171108839389,
+      0
+    ],
+    "size": [
+      1.91395274252552,
+      2,
+      0.36264366792437447
+    ],
+    "scale": 0.325,
+    "file": "sparkle"
+  },
+  {
+    "id": "icon/star",
+    "style": "icon",
+    "label": "Star",
+    "asset": "tree/catalog/icon/star.glb",
+    "preview": "tree/catalog/icon/star.png",
+    "loop": [
+      0,
+      0.9234755990768583,
+      -0.03128918010558316
+    ],
+    "size": [
+      1.9980222805370103,
+      2,
+      0.4201690090196732
+    ],
+    "scale": 0.325,
+    "file": "star"
+  },
+  {
+    "id": "icon/stocking",
+    "style": "icon",
+    "label": "Stocking",
+    "asset": "tree/catalog/icon/stocking.glb",
+    "preview": "tree/catalog/icon/stocking.png",
+    "loop": [
+      0.18557571859313,
+      0.919211215044589,
+      -0.046009969367051304
+    ],
+    "size": [
+      1.4943141532311977,
+      2,
+      0.6347015793014463
+    ],
+    "scale": 0.325,
+    "file": "stocking"
+  },
+  {
+    "id": "icon/teardrop",
+    "style": "icon",
+    "label": "Teardrop",
+    "asset": "tree/catalog/icon/teardrop.glb",
+    "preview": "tree/catalog/icon/teardrop.png",
+    "loop": [
+      0,
+      0.9294486076698575,
+      0
+    ],
+    "size": [
+      1.2236036728764028,
+      2,
+      1.0944634145830805
+    ],
+    "scale": 0.325,
+    "file": "teardrop"
+  },
+  {
+    "id": "icon/teddy-bear",
+    "style": "icon",
+    "label": "Teddy Bear",
+    "asset": "tree/catalog/icon/teddy-bear.glb",
+    "preview": "tree/catalog/icon/teddy-bear.png",
+    "loop": [
+      0,
+      0.9209821810491179,
+      -0.023899375519437542
+    ],
+    "size": [
+      1.2385678091622154,
+      2,
+      0.9658472142073037
+    ],
+    "scale": 0.325,
+    "file": "teddy-bear"
+  },
+  {
+    "id": "icon/toy-soldier",
+    "style": "icon",
+    "label": "Toy Soldier",
+    "asset": "tree/catalog/icon/toy-soldier.glb",
+    "preview": "tree/catalog/icon/toy-soldier.png",
+    "loop": [
+      0,
+      0.9286027037400955,
+      0
+    ],
+    "size": [
+      0.8340805287046031,
+      2,
+      0.8340805287046031
+    ],
+    "scale": 0.325,
+    "file": "toy-soldier"
+  },
+  {
+    "id": "icon/train",
+    "style": "icon",
+    "label": "Train",
+    "asset": "tree/catalog/icon/train.glb",
+    "preview": "tree/catalog/icon/train.png",
+    "loop": [
+      -0.08433735154332296,
+      0.5214457792134533,
+      0
+    ],
+    "size": [
+      2,
+      1.4265060129524194,
+      0.7943886981436543
+    ],
+    "scale": 0.325,
+    "file": "train"
+  },
+  {
+    "id": "icon/tree-truck",
+    "style": "icon",
+    "label": "Tree Truck",
+    "asset": "tree/catalog/icon/tree-truck.glb",
+    "preview": "tree/catalog/icon/tree-truck.png",
+    "loop": [
+      -0.36942498021920167,
+      0.2835022916724865,
+      0
+    ],
+    "size": [
+      2,
+      1.2572034118361977,
+      0.8938385784009665
+    ],
+    "scale": 0.325,
+    "file": "tree-truck"
+  },
+  {
+    "id": "icon/winter-hat",
+    "style": "icon",
+    "label": "Winter Hat",
+    "asset": "tree/catalog/icon/winter-hat.glb",
+    "preview": "tree/catalog/icon/winter-hat.png",
+    "loop": [
+      0,
+      0.9136051643246589,
+      0
+    ],
+    "size": [
+      1.7006459352194925,
+      2,
+      1.700645876715741
+    ],
+    "scale": 0.325,
+    "file": "winter-hat"
+  },
+  {
+    "id": "icon/wreath",
+    "style": "icon",
+    "label": "Wreath",
+    "asset": "tree/catalog/icon/wreath.glb",
+    "preview": "tree/catalog/icon/wreath.png",
+    "loop": [
+      0,
+      0.9173120681872752,
+      -0.10552875215867027
+    ],
+    "size": [
+      1.9815906895038458,
+      2,
+      0.6576156928222534
+    ],
+    "scale": 0.325,
+    "file": "wreath"
+  },
+  {
+    "id": "gold/acorn",
+    "style": "gold",
+    "label": "Acorn",
+    "asset": "tree/catalog/gold/acorn.glb",
+    "preview": "tree/catalog/gold/acorn.png",
+    "loop": [
+      0,
+      0.782,
+      0
+    ],
+    "size": [
+      1.0592046976089478,
+      1.7316694877743721,
+      1.0600698590278625
+    ],
+    "scale": 0.37536031245512813,
+    "file": "acorn"
+  },
+  {
+    "id": "gold/angel",
+    "style": "gold",
+    "label": "Angel",
+    "asset": "tree/catalog/gold/angel.glb",
+    "preview": "tree/catalog/gold/angel.png",
+    "loop": [
+      0,
+      0.902,
+      0
+    ],
+    "size": [
+      1.799391746520996,
+      1.8919776056408883,
+      0.37991487979888916
+    ],
+    "scale": 0.3435558634848741,
+    "file": "angel"
+  },
+  {
+    "id": "gold/ball",
+    "style": "gold",
+    "label": "Ball",
+    "asset": "tree/catalog/gold/ball.glb",
+    "preview": "tree/catalog/gold/ball.png",
+    "loop": [
+      0,
+      0.902,
+      0
+    ],
+    "size": [
+      1.7222652435302734,
+      1.8719999168515207,
+      1.759151041507721
+    ],
+    "scale": 0.3472222376447655,
+    "file": "ball"
+  },
+  {
+    "id": "gold/bell",
+    "style": "gold",
+    "label": "Bell",
+    "asset": "tree/catalog/gold/bell.glb",
+    "preview": "tree/catalog/gold/bell.png",
+    "loop": [
+      0,
+      0.9176000000000001,
+      0
+    ],
+    "size": [
+      1.593010663986206,
+      1.9100000203609468,
+      1.593010663986206
+    ],
+    "scale": 0.34031413249784404,
+    "file": "bell"
+  },
+  {
+    "id": "gold/bow",
+    "style": "gold",
+    "label": "Bow",
+    "asset": "tree/catalog/gold/bow.glb",
+    "preview": "tree/catalog/gold/bow.png",
+    "loop": [
+      0,
+      0.532,
+      0
+    ],
+    "size": [
+      1.7801285982131958,
+      1.713212490081787,
+      0.3034675866365433
+    ],
+    "scale": 0.3651421591970589,
+    "file": "bow"
+  },
+  {
+    "id": "gold/candle",
+    "style": "gold",
+    "label": "Candle",
+    "asset": "tree/catalog/gold/candle.glb",
+    "preview": "tree/catalog/gold/candle.png",
+    "loop": [
+      0,
+      0.962,
+      0
+    ],
+    "size": [
+      1.1156634092330933,
+      2.0020000289082525,
+      1.1326351761817932
+    ],
+    "scale": 0.32467531998711485,
+    "file": "candle"
+  },
+  {
+    "id": "gold/candy-cane",
+    "style": "gold",
+    "label": "Candy Cane",
+    "asset": "tree/catalog/gold/candy-cane.glb",
+    "preview": "tree/catalog/gold/candy-cane.png",
+    "loop": [
+      0.07,
+      0.952,
+      0
+    ],
+    "size": [
+      0.9400000274181366,
+      2.2219999287724495,
+      0.1999998539686203
+    ],
+    "scale": 0.29252926230249454,
+    "file": "candy-cane"
+  },
+  {
+    "id": "gold/candy",
+    "style": "gold",
+    "label": "Candy",
+    "asset": "tree/catalog/gold/candy.glb",
+    "preview": "tree/catalog/gold/candy.png",
+    "loop": [
+      0,
+      0.42200000000000004,
+      0
+    ],
+    "size": [
+      1.8196049928665161,
+      0.8697506950497628,
+      0.5799999833106995
+    ],
+    "scale": 0.3572203871434877,
+    "file": "candy"
+  },
+  {
+    "id": "gold/cardinal",
+    "style": "gold",
+    "label": "Cardinal",
+    "asset": "tree/catalog/gold/cardinal.glb",
+    "preview": "tree/catalog/gold/cardinal.png",
+    "loop": [
+      0.12,
+      0.45000000000000007,
+      0
+    ],
+    "size": [
+      1.8993335962295532,
+      1.4668422937393188,
+      0.3647843599319458
+    ],
+    "scale": 0.34222529485622866,
+    "file": "cardinal"
+  },
+  {
+    "id": "gold/christmas-pickle",
+    "style": "gold",
+    "label": "Christmas Pickle",
+    "asset": "tree/catalog/gold/christmas-pickle.glb",
+    "preview": "tree/catalog/gold/christmas-pickle.png",
+    "loop": [
+      -0.010000000000000005,
+      1.016,
+      0
+    ],
+    "size": [
+      0.6260521411895752,
+      2.1591097462773323,
+      0.6173713207244873
+    ],
+    "scale": 0.30105000504060025,
+    "file": "christmas-pickle"
+  },
+  {
+    "id": "gold/christmas-pudding",
+    "style": "gold",
+    "label": "Christmas Pudding",
+    "asset": "tree/catalog/gold/christmas-pudding.glb",
+    "preview": "tree/catalog/gold/christmas-pudding.png",
+    "loop": [
+      0,
+      0.962,
+      0
+    ],
+    "size": [
+      1.439997911453247,
+      1.8520000527501106,
+      1.4952908754348755
+    ],
+    "scale": 0.35097191224956414,
+    "file": "christmas-pudding"
+  },
+  {
+    "id": "gold/christmas-tree",
+    "style": "gold",
+    "label": "Christmas Tree",
+    "asset": "tree/catalog/gold/christmas-tree.glb",
+    "preview": "tree/catalog/gold/christmas-tree.png",
+    "loop": [
+      0,
+      1.112,
+      0
+    ],
+    "size": [
+      1.4982980489730835,
+      2.1887101719975472,
+      1.4689281582832336
+    ],
+    "scale": 0.29697856222177255,
+    "file": "christmas-tree"
+  },
+  {
+    "id": "gold/cross",
+    "style": "gold",
+    "label": "Cross",
+    "asset": "tree/catalog/gold/cross.glb",
+    "preview": "tree/catalog/gold/cross.png",
+    "loop": [
+      0,
+      0.952,
+      0
+    ],
+    "size": [
+      1.2000000476837158,
+      1.9719999883770942,
+      0.30188873410224915
+    ],
+    "scale": 0.32961460640521273,
+    "file": "cross"
+  },
+  {
+    "id": "gold/cupcake",
+    "style": "gold",
+    "label": "Cupcake",
+    "asset": "tree/catalog/gold/cupcake.glb",
+    "preview": "tree/catalog/gold/cupcake.png",
+    "loop": [
+      0,
+      0.972,
+      0
+    ],
+    "size": [
+      1.1998682022094727,
+      1.992000047981739,
+      1.1998682022094727
+    ],
+    "scale": 0.3263052130237492,
+    "file": "cupcake"
+  },
+  {
+    "id": "gold/drum",
+    "style": "gold",
+    "label": "Drum",
+    "asset": "tree/catalog/gold/drum.glb",
+    "preview": "tree/catalog/gold/drum.png",
+    "loop": [
+      0,
+      0.45599999999999996,
+      0
+    ],
+    "size": [
+      1.5997849702835083,
+      1.134859025478363,
+      1.4549443125724792
+    ],
+    "scale": 0.4063046047274774,
+    "file": "drum"
+  },
+  {
+    "id": "gold/finial",
+    "style": "gold",
+    "label": "Finial",
+    "asset": "tree/catalog/gold/finial.glb",
+    "preview": "tree/catalog/gold/finial.png",
+    "loop": [
+      0,
+      1.002,
+      0
+    ],
+    "size": [
+      0.9826907515525818,
+      2.0520000193715093,
+      1.0139076709747314
+    ],
+    "scale": 0.3167641295632557,
+    "file": "finial"
+  },
+  {
+    "id": "gold/foam-finger",
+    "style": "gold",
+    "label": "Foam Finger",
+    "asset": "tree/catalog/gold/foam-finger.glb",
+    "preview": "tree/catalog/gold/foam-finger.png",
+    "loop": [
+      0.3472,
+      1.012,
+      0
+    ],
+    "size": [
+      1.1663172245025635,
+      1.9950986931920052,
+      0.407554492354393
+    ],
+    "scale": 0.3257984190045505,
+    "file": "foam-finger"
+  },
+  {
+    "id": "gold/football-helmet",
+    "style": "gold",
+    "label": "Football Helmet",
+    "asset": "tree/catalog/gold/football-helmet.glb",
+    "preview": "tree/catalog/gold/football-helmet.png",
+    "loop": [
+      0.011765999999999999,
+      1,
+      0
+    ],
+    "size": [
+      2.0842400789260864,
+      1.9852565601468086,
+      0.9695345163345337
+    ],
+    "scale": 0.3118642648571058,
+    "file": "football-helmet"
+  },
+  {
+    "id": "gold/gift-box",
+    "style": "gold",
+    "label": "Gift Box",
+    "asset": "tree/catalog/gold/gift-box.glb",
+    "preview": "tree/catalog/gold/gift-box.png",
+    "loop": [
+      0,
+      0.8500000000000001,
+      0
+    ],
+    "size": [
+      1.315999984741211,
+      1.630087435245514,
+      1.315999984741211
+    ],
+    "scale": 0.398751616597855,
+    "file": "gift-box"
+  },
+  {
+    "id": "gold/gingerbread-cookie",
+    "style": "gold",
+    "label": "Gingerbread Cookie",
+    "asset": "tree/catalog/gold/gingerbread-cookie.glb",
+    "preview": "tree/catalog/gold/gingerbread-cookie.png",
+    "loop": [
+      0,
+      0.956,
+      0
+    ],
+    "size": [
+      1.809983730316162,
+      1.9809918773770332,
+      0.27165932208299637
+    ],
+    "scale": 0.3281184579417074,
+    "file": "gingerbread-cookie"
+  },
+  {
+    "id": "gold/gingerbread-house",
+    "style": "gold",
+    "label": "Gingerbread House",
+    "asset": "tree/catalog/gold/gingerbread-house.glb",
+    "preview": "tree/catalog/gold/gingerbread-house.png",
+    "loop": [
+      0,
+      0.902,
+      0
+    ],
+    "size": [
+      1.6359575986862183,
+      1.866999981224537,
+      0.2977326810359955
+    ],
+    "scale": 0.34815211919481376,
+    "file": "gingerbread-house"
+  },
+  {
+    "id": "gold/gingerbread-person",
+    "style": "gold",
+    "label": "Gingerbread Person",
+    "asset": "tree/catalog/gold/gingerbread-person.glb",
+    "preview": "tree/catalog/gold/gingerbread-person.png",
+    "loop": [
+      0,
+      0.962,
+      0
+    ],
+    "size": [
+      1.5994031429290771,
+      1.9519175241589546,
+      0.31496167182922363
+    ],
+    "scale": 0.3330058734321129,
+    "file": "gingerbread-person"
+  },
+  {
+    "id": "gold/heart",
+    "style": "gold",
+    "label": "Heart",
+    "asset": "tree/catalog/gold/heart.glb",
+    "preview": "tree/catalog/gold/heart.png",
+    "loop": [
+      0,
+      0.42600000000000005,
+      0
+    ],
+    "size": [
+      1.7597017288208008,
+      1.586013376712799,
+      0.2821301817893982
+    ],
+    "scale": 0.3693807816143782,
+    "file": "heart"
+  },
+  {
+    "id": "gold/holly-leaf",
+    "style": "gold",
+    "label": "Holly Leaf",
+    "asset": "tree/catalog/gold/holly-leaf.glb",
+    "preview": "tree/catalog/gold/holly-leaf.png",
+    "loop": [
+      0,
+      0.882,
+      0
+    ],
+    "size": [
+      0.9135341942310333,
+      1.9105055115818979,
+      0.3198574110865593
+    ],
+    "scale": 0.3402240904616916,
+    "file": "holly-leaf"
+  },
+  {
+    "id": "gold/holly",
+    "style": "gold",
+    "label": "Holly",
+    "asset": "tree/catalog/gold/holly.glb",
+    "preview": "tree/catalog/gold/holly.png",
+    "loop": [
+      -0.27,
+      0.392,
+      0
+    ],
+    "size": [
+      1.2494225203990936,
+      1.715885579586029,
+      0.39989708364009857
+    ],
+    "scale": 0.3788131375035028,
+    "file": "holly"
+  },
+  {
+    "id": "gold/ice-skate",
+    "style": "gold",
+    "label": "Ice Skate",
+    "asset": "tree/catalog/gold/ice-skate.glb",
+    "preview": "tree/catalog/gold/ice-skate.png",
+    "loop": [
+      -0.25,
+      0.98,
+      0
+    ],
+    "size": [
+      1.4150882959365845,
+      1.8073735716938972,
+      0.2845880687236786
+    ],
+    "scale": 0.3596378801704013,
+    "file": "ice-skate"
+  },
+  {
+    "id": "gold/icicle",
+    "style": "gold",
+    "label": "Icicle",
+    "asset": "tree/catalog/gold/icicle.glb",
+    "preview": "tree/catalog/gold/icicle.png",
+    "loop": [
+      0,
+      0.822,
+      0
+    ],
+    "size": [
+      0.7397574186325073,
+      1.8920000002980233,
+      0.7397574186325073
+    ],
+    "scale": 0.3435517969860537,
+    "file": "icicle"
+  },
+  {
+    "id": "gold/lantern",
+    "style": "gold",
+    "label": "Lantern",
+    "asset": "tree/catalog/gold/lantern.glb",
+    "preview": "tree/catalog/gold/lantern.png",
+    "loop": [
+      0,
+      0.9319999999999999,
+      0
+    ],
+    "size": [
+      0.9236710071563721,
+      1.7820000312924384,
+      0.9236710071563721
+    ],
+    "scale": 0.36475869168676267,
+    "file": "lantern"
+  },
+  {
+    "id": "gold/lollipop",
+    "style": "gold",
+    "label": "Lollipop",
+    "asset": "tree/catalog/gold/lollipop.glb",
+    "preview": "tree/catalog/gold/lollipop.png",
+    "loop": [
+      0,
+      1.032,
+      0
+    ],
+    "size": [
+      1.099784016609192,
+      2.152000071823597,
+      0.23977705091238022
+    ],
+    "scale": 0.3020445995846052,
+    "file": "lollipop"
+  },
+  {
+    "id": "gold/mitten",
+    "style": "gold",
+    "label": "Mitten",
+    "asset": "tree/catalog/gold/mitten.glb",
+    "preview": "tree/catalog/gold/mitten.png",
+    "loop": [
+      0,
+      0.922,
+      0
+    ],
+    "size": [
+      1.1713831424713135,
+      1.9142331646084787,
+      0.3424811363220215
+    ],
+    "scale": 0.3395615602203536,
+    "file": "mitten"
+  },
+  {
+    "id": "gold/nutcracker",
+    "style": "gold",
+    "label": "Nutcracker",
+    "asset": "tree/catalog/gold/nutcracker.glb",
+    "preview": "tree/catalog/gold/nutcracker.png",
+    "loop": [
+      0,
+      0.962,
+      0
+    ],
+    "size": [
+      0.9999974370002747,
+      2.0119999597668645,
+      0.34345708787441254
+    ],
+    "scale": 0.3230616366788184,
+    "file": "nutcracker"
+  },
+  {
+    "id": "gold/onion-dome",
+    "style": "gold",
+    "label": "Onion Dome",
+    "asset": "tree/catalog/gold/onion-dome.glb",
+    "preview": "tree/catalog/gold/onion-dome.png",
+    "loop": [
+      0,
+      1.022,
+      0
+    ],
+    "size": [
+      1.2899762392044067,
+      2.0420000479817393,
+      1.2899762392044067
+    ],
+    "scale": 0.31831536960170176,
+    "file": "onion-dome"
+  },
+  {
+    "id": "gold/owl",
+    "style": "gold",
+    "label": "Owl",
+    "asset": "tree/catalog/gold/owl.glb",
+    "preview": "tree/catalog/gold/owl.png",
+    "loop": [
+      0,
+      0.722,
+      0
+    ],
+    "size": [
+      1.2799737453460693,
+      1.6443862915039062,
+      0.8674564063549042
+    ],
+    "scale": 0.3952842488157266,
+    "file": "owl"
+  },
+  {
+    "id": "gold/penguin",
+    "style": "gold",
+    "label": "Penguin",
+    "asset": "tree/catalog/gold/penguin.glb",
+    "preview": "tree/catalog/gold/penguin.png",
+    "loop": [
+      0,
+      0.722,
+      0
+    ],
+    "size": [
+      1.279832363128662,
+      1.7019797013401985,
+      0.9899819493293762
+    ],
+    "scale": 0.38190819754675526,
+    "file": "penguin"
+  },
+  {
+    "id": "gold/pennant-hand",
+    "style": "gold",
+    "label": "Pennant Hand",
+    "asset": "tree/catalog/gold/pennant-hand.glb",
+    "preview": "tree/catalog/gold/pennant-hand.png",
+    "loop": [
+      0.05,
+      1.052,
+      0
+    ],
+    "size": [
+      1.274371862411499,
+      2.1220000002980233,
+      0.3078874796628952
+    ],
+    "scale": 0.30631479731795996,
+    "file": "pennant-hand"
+  },
+  {
+    "id": "gold/pinecone",
+    "style": "gold",
+    "label": "Pinecone",
+    "asset": "tree/catalog/gold/pinecone.glb",
+    "preview": "tree/catalog/gold/pinecone.png",
+    "loop": [
+      0,
+      0.962,
+      0
+    ],
+    "size": [
+      1.4029786586761475,
+      1.9920000384449958,
+      1.3638616800308228
+    ],
+    "scale": 0.32630521458594247,
+    "file": "pinecone"
+  },
+  {
+    "id": "gold/poinsettia",
+    "style": "gold",
+    "label": "Poinsettia",
+    "asset": "tree/catalog/gold/poinsettia.glb",
+    "preview": "tree/catalog/gold/poinsettia.png",
+    "loop": [
+      0,
+      1.022,
+      0
+    ],
+    "size": [
+      1.7428706884384155,
+      1.8354840801358223,
+      0.3279045522212982
+    ],
+    "scale": 0.3541300123681276,
+    "file": "poinsettia"
+  },
+  {
+    "id": "gold/polar-bear",
+    "style": "gold",
+    "label": "Polar Bear",
+    "asset": "tree/catalog/gold/polar-bear.glb",
+    "preview": "tree/catalog/gold/polar-bear.png",
+    "loop": [
+      -0.05,
+      0.372,
+      0
+    ],
+    "size": [
+      1.7247864603996277,
+      1.1619999693036078,
+      0.5399793982505798
+    ],
+    "scale": 0.37685824588940536,
+    "file": "polar-bear"
+  },
+  {
+    "id": "gold/reindeer",
+    "style": "gold",
+    "label": "Reindeer",
+    "asset": "tree/catalog/gold/reindeer.glb",
+    "preview": "tree/catalog/gold/reindeer.png",
+    "loop": [
+      -0.08000000000000002,
+      0.26,
+      0
+    ],
+    "size": [
+      1.6970849633216858,
+      1.9599593877792358,
+      0.3348483145236969
+    ],
+    "scale": 0.33163952480489567,
+    "file": "reindeer"
+  },
+  {
+    "id": "gold/rocking-horse",
+    "style": "gold",
+    "label": "Rocking Horse",
+    "asset": "tree/catalog/gold/rocking-horse.glb",
+    "preview": "tree/catalog/gold/rocking-horse.png",
+    "loop": [
+      0,
+      0.30200000000000005,
+      0
+    ],
+    "size": [
+      1.874984622001648,
+      1.6634407043457031,
+      0.2848437875509262
+    ],
+    "scale": 0.3466695099110145,
+    "file": "rocking-horse"
+  },
+  {
+    "id": "gold/santa",
+    "style": "gold",
+    "label": "Santa",
+    "asset": "tree/catalog/gold/santa.glb",
+    "preview": "tree/catalog/gold/santa.png",
+    "loop": [
+      0,
+      0.862,
+      0
+    ],
+    "size": [
+      1.509687602519989,
+      1.8519220541119576,
+      0.49978873133659363
+    ],
+    "scale": 0.3509866943680257,
+    "file": "santa"
+  },
+  {
+    "id": "gold/sleigh",
+    "style": "gold",
+    "label": "Sleigh",
+    "asset": "tree/catalog/gold/sleigh.glb",
+    "preview": "tree/catalog/gold/sleigh.png",
+    "loop": [
+      -0.21999999999999997,
+      0.42600000000000005,
+      0
+    ],
+    "size": [
+      1.963296890258789,
+      1.1609323704838754,
+      0.32117193937301636
+    ],
+    "scale": 0.331075754882045,
+    "file": "sleigh"
+  },
+  {
+    "id": "gold/snow-globe",
+    "style": "gold",
+    "label": "Snow Globe",
+    "asset": "tree/catalog/gold/snow-globe.glb",
+    "preview": "tree/catalog/gold/snow-globe.png",
+    "loop": [
+      0,
+      0.922,
+      0
+    ],
+    "size": [
+      1.1999611854553223,
+      1.8920000360608102,
+      1.211241364479065
+    ],
+    "scale": 0.3435517904922009,
+    "file": "snow-globe"
+  },
+  {
+    "id": "gold/snowflake",
+    "style": "gold",
+    "label": "Snowflake",
+    "asset": "tree/catalog/gold/snowflake.glb",
+    "preview": "tree/catalog/gold/snowflake.png",
+    "loop": [
+      0,
+      1.1736,
+      0
+    ],
+    "size": [
+      1.9198763370513916,
+      2.311999988412857,
+      0.1993301659822464
+    ],
+    "scale": 0.2811418699211207,
+    "file": "snowflake"
+  },
+  {
+    "id": "gold/snowman",
+    "style": "gold",
+    "label": "Snowman",
+    "asset": "tree/catalog/gold/snowman.glb",
+    "preview": "tree/catalog/gold/snowman.png",
+    "loop": [
+      0,
+      0.892,
+      0
+    ],
+    "size": [
+      0.959967315196991,
+      1.9419968007206916,
+      0.9998593628406525
+    ],
+    "scale": 0.3347070395578301,
+    "file": "snowman"
+  },
+  {
+    "id": "gold/sparkle",
+    "style": "gold",
+    "label": "Sparkle",
+    "asset": "tree/catalog/gold/sparkle.glb",
+    "preview": "tree/catalog/gold/sparkle.png",
+    "loop": [
+      0,
+      1.022,
+      0
+    ],
+    "size": [
+      1.5522619485855103,
+      2.0509267972111704,
+      0.28844083845615387
+    ],
+    "scale": 0.3169298879335252,
+    "file": "sparkle"
+  },
+  {
+    "id": "gold/star",
+    "style": "gold",
+    "label": "Star",
+    "asset": "tree/catalog/gold/star.glb",
+    "preview": "tree/catalog/gold/star.png",
+    "loop": [
+      0,
+      1.032,
+      0
+    ],
+    "size": [
+      1.8519586324691772,
+      1.9430214188694954,
+      0.3499106466770172
+    ],
+    "scale": 0.3345305376912357,
+    "file": "star"
+  },
+  {
+    "id": "gold/stocking",
+    "style": "gold",
+    "label": "Stocking",
+    "asset": "tree/catalog/gold/stocking.glb",
+    "preview": "tree/catalog/gold/stocking.png",
+    "loop": [
+      0,
+      0.942,
+      0
+    ],
+    "size": [
+      1.0499079525470734,
+      1.9128179906010627,
+      0.38495485484600067
+    ],
+    "scale": 0.33981278051224895,
+    "file": "stocking"
+  },
+  {
+    "id": "gold/teardrop",
+    "style": "gold",
+    "label": "Teardrop",
+    "asset": "tree/catalog/gold/teardrop.glb",
+    "preview": "tree/catalog/gold/teardrop.png",
+    "loop": [
+      0,
+      0.842,
+      0
+    ],
+    "size": [
+      1.109905481338501,
+      1.9073500631451608,
+      1.1699431538581848
+    ],
+    "scale": 0.34078694444174046,
+    "file": "teardrop"
+  },
+  {
+    "id": "gold/teddy-bear",
+    "style": "gold",
+    "label": "Teddy Bear",
+    "asset": "tree/catalog/gold/teddy-bear.glb",
+    "preview": "tree/catalog/gold/teddy-bear.png",
+    "loop": [
+      0,
+      0.8119999999999999,
+      0
+    ],
+    "size": [
+      1.2399489879608154,
+      1.8319942663311957,
+      0.764775961637497
+    ],
+    "scale": 0.3548046038930617,
+    "file": "teddy-bear"
+  },
+  {
+    "id": "gold/toy-soldier",
+    "style": "gold",
+    "label": "Toy Soldier",
+    "asset": "tree/catalog/gold/toy-soldier.glb",
+    "preview": "tree/catalog/gold/toy-soldier.png",
+    "loop": [
+      0,
+      1.032,
+      0
+    ],
+    "size": [
+      0.9001635909080505,
+      2.0820000193715096,
+      0.32985496520996094
+    ],
+    "scale": 0.31219980497224714,
+    "file": "toy-soldier"
+  },
+  {
+    "id": "gold/train",
+    "style": "gold",
+    "label": "Train",
+    "asset": "tree/catalog/gold/train.glb",
+    "preview": "tree/catalog/gold/train.png",
+    "loop": [
+      -0.45999999999999996,
+      0.632,
+      0
+    ],
+    "size": [
+      1.7899731397628784,
+      1.5019996545910836,
+      0.6046905815601349
+    ],
+    "scale": 0.36313394070600796,
+    "file": "train"
+  },
+  {
+    "id": "gold/tree-truck",
+    "style": "gold",
+    "label": "Tree Truck",
+    "asset": "tree/catalog/gold/tree-truck.glb",
+    "preview": "tree/catalog/gold/tree-truck.png",
+    "loop": [
+      0.3,
+      0.352,
+      0
+    ],
+    "size": [
+      2.0416783690452576,
+      1.123097836971283,
+      0.5271231532096863
+    ],
+    "scale": 0.3183655221385125,
+    "file": "tree-truck"
+  },
+  {
+    "id": "gold/winter-hat",
+    "style": "gold",
+    "label": "Winter Hat",
+    "asset": "tree/catalog/gold/winter-hat.glb",
+    "preview": "tree/catalog/gold/winter-hat.png",
+    "loop": [
+      0,
+      0.902,
+      0
+    ],
+    "size": [
+      1.399999976158142,
+      1.7520000312924386,
+      1.399999976158142
+    ],
+    "scale": 0.3710045595835403,
+    "file": "winter-hat"
+  },
+  {
+    "id": "gold/wreath",
+    "style": "gold",
+    "label": "Wreath",
+    "asset": "tree/catalog/gold/wreath.glb",
+    "preview": "tree/catalog/gold/wreath.png",
+    "loop": [
+      0,
+      0.762,
+      0
+    ],
+    "size": [
+      1.535739004611969,
+      1.6972064207196236,
+      0.38412822782993317
+    ],
+    "scale": 0.3829822890514384,
+    "file": "wreath"
+  },
+  {
+    "id": "classic/ball",
+    "style": "classic",
+    "label": "Ball",
+    "asset": "tree/catalog/classic/01-ball.glb",
+    "preview": "tree/catalog/classic/01-ball.png",
+    "loop": [
+      0.026066350710900472,
+      0.856872037914692,
+      0
+    ],
+    "size": [
+      1.5926392674446106,
+      1.895635791984497,
+      1.484407901763916
+    ],
+    "scale": 0.3428928714832558,
+    "file": "01-ball"
+  },
+  {
+    "id": "classic/star",
+    "style": "classic",
+    "label": "Star",
+    "asset": "tree/catalog/classic/02-star.glb",
+    "preview": "tree/catalog/classic/02-star.png",
+    "loop": [
+      0.04976303317535546,
+      0.8839810426540285,
+      0
+    ],
+    "size": [
+      1.8101459741592407,
+      1.8557685177035244,
+      0.4061988592147827
+    ],
+    "scale": 0.3502592019420406,
+    "file": "02-star"
+  },
+  {
+    "id": "classic/snowflake",
+    "style": "classic",
+    "label": "Snowflake",
+    "asset": "tree/catalog/classic/03-snowflake.glb",
+    "preview": "tree/catalog/classic/03-snowflake.png",
+    "loop": [
+      0.02369668246445497,
+      0.8813270142180096,
+      0
+    ],
+    "size": [
+      1.653752326965332,
+      1.8943317195278775,
+      0.22367772459983826
+    ],
+    "scale": 0.34312892156079133,
+    "file": "03-snowflake"
+  },
+  {
+    "id": "classic/christmas-tree",
+    "style": "classic",
+    "label": "Christmas Tree",
+    "asset": "tree/catalog/classic/04-christmas-tree.glb",
+    "preview": "tree/catalog/classic/04-christmas-tree.png",
+    "loop": [
+      -0.009478672985781991,
+      0.8923222748815166,
+      0
+    ],
+    "size": [
+      1.7129939198493958,
+      1.8754596812903035,
+      0.3879512846469879
+    ],
+    "scale": 0.34658169753497686,
+    "file": "04-christmas-tree"
+  },
+  {
+    "id": "classic/bell",
+    "style": "classic",
+    "label": "Bell",
+    "asset": "tree/catalog/classic/05-bell.glb",
+    "preview": "tree/catalog/classic/05-bell.png",
+    "loop": [
+      -0.02369668246445497,
+      0.8695734597156398,
+      0
+    ],
+    "size": [
+      1.7340047955513,
+      1.8467471457431666,
+      1.6153228282928467
+    ],
+    "scale": 0.35197022044857557,
+    "file": "05-bell"
+  },
+  {
+    "id": "classic/heart",
+    "style": "classic",
+    "label": "Heart",
+    "asset": "tree/catalog/classic/06-heart.glb",
+    "preview": "tree/catalog/classic/06-heart.png",
+    "loop": [
+      0.033175355450236976,
+      0.8553554502369668,
+      0
+    ],
+    "size": [
+      1.6587677597999573,
+      1.8327642765881325,
+      0.9040650129318237
+    ],
+    "scale": 0.3546555377050658,
+    "file": "06-heart"
+  },
+  {
+    "id": "classic/angel",
+    "style": "classic",
+    "label": "Angel",
+    "asset": "tree/catalog/classic/07-angel.glb",
+    "preview": "tree/catalog/classic/07-angel.png",
+    "loop": [
+      0.08056872037914692,
+      0.9268246445497631,
+      0
+    ],
+    "size": [
+      1.6682464480400085,
+      1.8656113821705937,
+      0.45837031304836273
+    ],
+    "scale": 0.34841125338962114,
+    "file": "07-angel"
+  },
+  {
+    "id": "classic/candy-cane",
+    "style": "classic",
+    "label": "Candy Cane",
+    "asset": "tree/catalog/classic/08-candy-cane.glb",
+    "preview": "tree/catalog/classic/08-candy-cane.png",
+    "loop": [
+      0.023696682464454975,
+      0.9357345971563982,
+      0
+    ],
+    "size": [
+      1.0568720698356628,
+      1.9509763020375894,
+      0.30682985484600067
+    ],
+    "scale": 0.3331665276103782,
+    "file": "08-candy-cane"
+  },
+  {
+    "id": "classic/snowman",
+    "style": "classic",
+    "label": "Snowman",
+    "asset": "tree/catalog/classic/09-snowman.glb",
+    "preview": "tree/catalog/classic/09-snowman.png",
+    "loop": [
+      0.004739336492890992,
+      0.9463507109004741,
+      0
+    ],
+    "size": [
+      1.1847898960113525,
+      1.8797725201267486,
+      0.8426665365695953
+    ],
+    "scale": 0.3457865209967917,
+    "file": "09-snowman"
+  },
+  {
+    "id": "classic/santa",
+    "style": "classic",
+    "label": "Santa",
+    "asset": "tree/catalog/classic/10-santa.glb",
+    "preview": "tree/catalog/classic/10-santa.png",
+    "loop": [
+      -0.01421800947867299,
+      0.9457819905213269,
+      0
+    ],
+    "size": [
+      1.464455008506775,
+      1.8750900399021062,
+      0.823203057050705
+    ],
+    "scale": 0.3466500200886006,
+    "file": "10-santa"
+  },
+  {
+    "id": "classic/reindeer",
+    "style": "classic",
+    "label": "Reindeer",
+    "asset": "tree/catalog/classic/11-reindeer.glb",
+    "preview": "tree/catalog/classic/11-reindeer.png",
+    "loop": [
+      0.05687203791469195,
+      0.9569668246445497,
+      0
+    ],
+    "size": [
+      1.8436018824577332,
+      1.9886635093030771,
+      0.3638986498117447
+    ],
+    "scale": 0.32685268118978617,
+    "file": "11-reindeer"
+  },
+  {
+    "id": "classic/icicle",
+    "style": "classic",
+    "label": "Icicle",
+    "asset": "tree/catalog/classic/12-icicle.glb",
+    "preview": "tree/catalog/classic/12-icicle.png",
+    "loop": [
+      0.021327014218009477,
+      0.9505213270142181,
+      0
+    ],
+    "size": [
+      0.4423540532588959,
+      1.9722454244449241,
+      0.4170834571123123
+    ],
+    "scale": 0.329573587517861,
+    "file": "12-icicle"
+  },
+  {
+    "id": "classic/finial",
+    "style": "classic",
+    "label": "Finial",
+    "asset": "tree/catalog/classic/13-finial.glb",
+    "preview": "tree/catalog/classic/13-finial.png",
+    "loop": [
+      0.009478672985781991,
+      0.9675829383886256,
+      0
+    ],
+    "size": [
+      0.8686500191688538,
+      1.9770005318677821,
+      0.8136923909187317
+    ],
+    "scale": 0.32878089283360434,
+    "file": "13-finial"
+  },
+  {
+    "id": "classic/teardrop",
+    "style": "classic",
+    "label": "Teardrop",
+    "asset": "tree/catalog/classic/14-teardrop.glb",
+    "preview": "tree/catalog/classic/14-teardrop.png",
+    "loop": [
+      -0.033175355450236976,
+      0.8955450236966825,
+      0
+    ],
+    "size": [
+      0.8625592589378357,
+      1.9554231792857864,
+      0.8092296421527863
+    ],
+    "scale": 0.33240886519377916,
+    "file": "14-teardrop"
+  },
+  {
+    "id": "classic/gingerbread-person",
+    "style": "classic",
+    "label": "Gingerbread Person",
+    "asset": "tree/catalog/classic/15-gingerbread-person.glb",
+    "preview": "tree/catalog/classic/15-gingerbread-person.png",
+    "loop": [
+      -0.01421800947867299,
+      0.9831279620853082,
+      0
+    ],
+    "size": [
+      1.5355451107025146,
+      1.9841516346064225,
+      0.26310302317142487
+    ],
+    "scale": 0.3275959300000448,
+    "file": "15-gingerbread-person"
+  },
+  {
+    "id": "classic/stocking",
+    "style": "classic",
+    "label": "Stocking",
+    "asset": "tree/catalog/classic/16-stocking.glb",
+    "preview": "tree/catalog/classic/16-stocking.png",
+    "loop": [
+      0.06635071090047395,
+      0.8635071090047394,
+      0
+    ],
+    "size": [
+      1.3222748637199402,
+      1.7946919745390448,
+      0.5528571307659149
+    ],
+    "scale": 0.3621791422825905,
+    "file": "16-stocking"
+  },
+  {
+    "id": "classic/gift-box",
+    "style": "classic",
+    "label": "Gift Box",
+    "asset": "tree/catalog/classic/17-gift-box.glb",
+    "preview": "tree/catalog/classic/17-gift-box.png",
+    "loop": [
+      0.033175355450236976,
+      0.7865402843601896,
+      0
+    ],
+    "size": [
+      1.6919431686401367,
+      1.7237156625635817,
+      0.6612087786197662
+    ],
+    "scale": 0.37709235584324446,
+    "file": "17-gift-box"
+  },
+  {
+    "id": "classic/bow",
+    "style": "classic",
+    "label": "Bow",
+    "asset": "tree/catalog/classic/18-bow.glb",
+    "preview": "tree/catalog/classic/18-bow.png",
+    "loop": [
+      0.014218009478672994,
+      0.7332701421800948,
+      0
+    ],
+    "size": [
+      1.9905213713645935,
+      1.670813705724845,
+      0.3097531795501709
+    ],
+    "scale": 0.3265476117718823,
+    "file": "18-bow"
+  },
+  {
+    "id": "classic/wreath",
+    "style": "classic",
+    "label": "Wreath",
+    "asset": "tree/catalog/classic/19-wreath.glb",
+    "preview": "tree/catalog/classic/19-wreath.png",
+    "loop": [
+      -0.014218009478672994,
+      0.8528909952606636,
+      0
+    ],
+    "size": [
+      2.023391842842102,
+      1.861119938012548,
+      0.4170854687690735
+    ],
+    "scale": 0.3212427698072536,
+    "file": "19-wreath"
+  },
+  {
+    "id": "classic/pinecone",
+    "style": "classic",
+    "label": "Pinecone",
+    "asset": "tree/catalog/classic/20-pinecone.glb",
+    "preview": "tree/catalog/classic/20-pinecone.png",
+    "loop": [
+      -0.02843601895734598,
+      0.8369668246445497,
+      0
+    ],
+    "size": [
+      1.4017027616500854,
+      1.8660663710174403,
+      1.3026441931724548
+    ],
+    "scale": 0.3483263029093648,
+    "file": "20-pinecone"
+  },
+  {
+    "id": "classic/cardinal",
+    "style": "classic",
+    "label": "Cardinal",
+    "asset": "tree/catalog/classic/21-cardinal.glb",
+    "preview": "tree/catalog/classic/21-cardinal.png",
+    "loop": [
+      0.03659561442197079,
+      0.7792428341357609,
+      0
+    ],
+    "size": [
+      1.8994296789169312,
+      1.7590952200762788,
+      0.7591539621353149
+    ],
+    "scale": 0.3422079833830094,
+    "file": "21-cardinal"
+  },
+  {
+    "id": "classic/gingerbread-house",
+    "style": "classic",
+    "label": "Gingerbread House",
+    "asset": "tree/catalog/classic/22-gingerbread-house.glb",
+    "preview": "tree/catalog/classic/22-gingerbread-house.png",
+    "loop": [
+      0.07819905213270142,
+      0.9819905213270141,
+      0
+    ],
+    "size": [
+      1.9763033986091614,
+      1.8942180103812172,
+      0.5441239774227142
+    ],
+    "scale": 0.3288968690017143,
+    "file": "22-gingerbread-house"
+  },
+  {
+    "id": "classic/nutcracker",
+    "style": "classic",
+    "label": "Nutcracker",
+    "asset": "tree/catalog/classic/23-nutcracker.glb",
+    "preview": "tree/catalog/classic/23-nutcracker.png",
+    "loop": [
+      -0.030805687203791468,
+      1.010616113744076,
+      0
+    ],
+    "size": [
+      0.9715640246868134,
+      1.9508341451504785,
+      0.4752453714609146
+    ],
+    "scale": 0.33319080538743695,
+    "file": "23-nutcracker"
+  },
+  {
+    "id": "classic/sleigh",
+    "style": "classic",
+    "label": "Sleigh",
+    "asset": "tree/catalog/classic/24-sleigh.glb",
+    "preview": "tree/catalog/classic/24-sleigh.png",
+    "loop": [
+      0.042654028436018954,
+      0.7675829383886257,
+      0
+    ],
+    "size": [
+      2.0639874935150146,
+      1.5388815704143444,
+      0.3326271325349808
+    ],
+    "scale": 0.31492438885520385,
+    "file": "24-sleigh"
+  },
+  {
+    "id": "classic/onion-dome",
+    "style": "classic",
+    "label": "Onion Dome",
+    "asset": "tree/catalog/classic/25-onion-dome.glb",
+    "preview": "tree/catalog/classic/25-onion-dome.png",
+    "loop": [
+      0,
+      0.8991469194312796,
+      0
+    ],
+    "size": [
+      1.7345554828643799,
+      1.886901376130174,
+      1.6156644225120544
+    ],
+    "scale": 0.3444801133873134,
+    "file": "25-onion-dome"
+  },
+  {
+    "id": "classic/football-helmet",
+    "style": "classic",
+    "label": "Football Helmet",
+    "asset": "tree/catalog/classic/26-football-helmet.glb",
+    "preview": "tree/catalog/classic/26-football-helmet.png",
+    "loop": [
+      -0.016587677725118488,
+      0.7527962085308058,
+      0
+    ],
+    "size": [
+      1.73934805393219,
+      1.7522593047918302,
+      0.9175723195075989
+    ],
+    "scale": 0.3709496637983158,
+    "file": "26-football-helmet"
+  },
+  {
+    "id": "classic/foam-finger",
+    "style": "classic",
+    "label": "Foam Finger",
+    "asset": "tree/catalog/classic/27-foam-finger.glb",
+    "preview": "tree/catalog/classic/27-foam-finger.png",
+    "loop": [
+      0.29383886255924174,
+      0.9440758293838862,
+      0
+    ],
+    "size": [
+      1.0142179727554321,
+      1.8420342645020846,
+      0.2042274922132492
+    ],
+    "scale": 0.35287074324629886,
+    "file": "27-foam-finger"
+  },
+  {
+    "id": "classic/pennant-hand",
+    "style": "classic",
+    "label": "Pennant Hand",
+    "asset": "tree/catalog/classic/28-pennant-hand.glb",
+    "preview": "tree/catalog/classic/28-pennant-hand.png",
+    "loop": [
+      0.1387760846267756,
+      0.8342545687041023,
+      0
+    ],
+    "size": [
+      1.3883150517940521,
+      1.809389949288327,
+      0.21185044944286346
+    ],
+    "scale": 0.359237101021623,
+    "file": "28-pennant-hand"
+  },
+  {
+    "id": "classic/holly",
+    "style": "classic",
+    "label": "Holly",
+    "asset": "tree/catalog/classic/29-holly.glb",
+    "preview": "tree/catalog/classic/29-holly.png",
+    "loop": [
+      -0.18009478672985785,
+      0.5649289099526067,
+      0
+    ],
+    "size": [
+      1.5825744271278381,
+      1.2654028534889221,
+      0.22367772459983826
+    ],
+    "scale": 0.4107231791806869,
+    "file": "29-holly"
+  },
+  {
+    "id": "classic/sparkle",
+    "style": "classic",
+    "label": "Sparkle",
+    "asset": "tree/catalog/classic/30-sparkle.glb",
+    "preview": "tree/catalog/classic/30-sparkle.png",
+    "loop": [
+      0,
+      0.8392417061611375,
+      0
+    ],
+    "size": [
+      1.5806755423545837,
+      1.826782614318963,
+      0.2575842812657356
+    ],
+    "scale": 0.35581683058787184,
+    "file": "30-sparkle"
+  },
+  {
+    "id": "classic/gingerbread-cookie",
+    "style": "classic",
+    "label": "Gingerbread Cookie",
+    "asset": "tree/catalog/classic/31-gingerbread-cookie.glb",
+    "preview": "tree/catalog/classic/31-gingerbread-cookie.png",
+    "loop": [
+      0,
+      0.7865402843601896,
+      0
+    ],
+    "size": [
+      1.4976302981376648,
+      1.747412323559065,
+      0.25285306572914124
+    ],
+    "scale": 0.3719786058713973,
+    "file": "31-gingerbread-cookie"
+  },
+  {
+    "id": "classic/candy",
+    "style": "classic",
+    "label": "Candy",
+    "asset": "tree/catalog/classic/32-candy.glb",
+    "preview": "tree/catalog/classic/32-candy.png",
+    "loop": [
+      0,
+      0.4221800947867299,
+      0
+    ],
+    "size": [
+      1.8199052214622498,
+      1.0080189565502073,
+      0.3974246382713318
+    ],
+    "scale": 0.35716145672560945,
+    "file": "32-candy"
+  },
+  {
+    "id": "classic/lollipop",
+    "style": "classic",
+    "label": "Lollipop",
+    "asset": "tree/catalog/classic/33-lollipop.glb",
+    "preview": "tree/catalog/classic/33-lollipop.png",
+    "loop": [
+      0,
+      0.9002843601895736,
+      0
+    ],
+    "size": [
+      1.2037914395332336,
+      1.9322296334697173,
+      0.6547272801399231
+    ],
+    "scale": 0.336398939722703,
+    "file": "33-lollipop"
+  },
+  {
+    "id": "classic/cupcake",
+    "style": "classic",
+    "label": "Cupcake",
+    "asset": "tree/catalog/classic/34-cupcake.glb",
+    "preview": "tree/catalog/classic/34-cupcake.png",
+    "loop": [
+      0,
+      0.8350710900473933,
+      0
+    ],
+    "size": [
+      1.298448085784912,
+      1.7899526165771822,
+      0.7047261297702789
+    ],
+    "scale": 0.36313810431639,
+    "file": "34-cupcake"
+  },
+  {
+    "id": "classic/christmas-pudding",
+    "style": "classic",
+    "label": "Christmas Pudding",
+    "asset": "tree/catalog/classic/35-christmas-pudding.glb",
+    "preview": "tree/catalog/classic/35-christmas-pudding.png",
+    "loop": [
+      0,
+      0.7154502369668247,
+      0
+    ],
+    "size": [
+      1.3744075894355774,
+      1.6478862710501911,
+      1.0363366901874542
+    ],
+    "scale": 0.3944446964691063,
+    "file": "35-christmas-pudding"
+  },
+  {
+    "id": "classic/candle",
+    "style": "classic",
+    "label": "Candle",
+    "asset": "tree/catalog/classic/36-candle.glb",
+    "preview": "tree/catalog/classic/36-candle.png",
+    "loop": [
+      0,
+      0.8883412322274882,
+      0
+    ],
+    "size": [
+      1.0542212128639221,
+      1.8277535503975588,
+      0.29282617568969727
+    ],
+    "scale": 0.35562781418677425,
+    "file": "36-candle"
+  },
+  {
+    "id": "classic/lantern",
+    "style": "classic",
+    "label": "Lantern",
+    "asset": "tree/catalog/classic/37-lantern.glb",
+    "preview": "tree/catalog/classic/37-lantern.png",
+    "loop": [
+      0,
+      0.8587677725118483,
+      0
+    ],
+    "size": [
+      0.8967209458351135,
+      1.6904265307349051,
+      0.3960793912410736
+    ],
+    "scale": 0.38451833793534673,
+    "file": "37-lantern"
+  },
+  {
+    "id": "classic/snow-globe",
+    "style": "classic",
+    "label": "Snow Globe",
+    "asset": "tree/catalog/classic/38-snow-globe.glb",
+    "preview": "tree/catalog/classic/38-snow-globe.png",
+    "loop": [
+      0,
+      0.8813270142180096,
+      0
+    ],
+    "size": [
+      1.2322274446487427,
+      1.8658957740170132,
+      0.9675423800945282
+    ],
+    "scale": 0.3483581500378452,
+    "file": "38-snow-globe"
+  },
+  {
+    "id": "classic/mitten",
+    "style": "classic",
+    "label": "Mitten",
+    "asset": "tree/catalog/classic/39-mitten.glb",
+    "preview": "tree/catalog/classic/39-mitten.png",
+    "loop": [
+      -0.014218009478672994,
+      0.8439810426540284,
+      0
+    ],
+    "size": [
+      0.9857820272445679,
+      1.747355483622065,
+      0.46203556656837463
+    ],
+    "scale": 0.37199070600827344,
+    "file": "39-mitten"
+  },
+  {
+    "id": "classic/ice-skate",
+    "style": "classic",
+    "label": "Ice Skate",
+    "asset": "tree/catalog/classic/40-ice-skate.glb",
+    "preview": "tree/catalog/classic/40-ice-skate.png",
+    "loop": [
+      -0.11848341232227488,
+      0.8824644549763033,
+      0
+    ],
+    "size": [
+      1.327014148235321,
+      1.7093839286839794,
+      0.395853728055954
+    ],
+    "scale": 0.38025395529512324,
+    "file": "40-ice-skate"
+  },
+  {
+    "id": "classic/winter-hat",
+    "style": "classic",
+    "label": "Winter Hat",
+    "asset": "tree/catalog/classic/41-winter-hat.glb",
+    "preview": "tree/catalog/classic/41-winter-hat.png",
+    "loop": [
+      0,
+      0.8824644549763033,
+      0
+    ],
+    "size": [
+      1.450236976146698,
+      1.7141232131993602,
+      0.8407478332519531
+    ],
+    "scale": 0.37920261215458034,
+    "file": "41-winter-hat"
+  },
+  {
+    "id": "classic/polar-bear",
+    "style": "classic",
+    "label": "Polar Bear",
+    "asset": "tree/catalog/classic/42-polar-bear.glb",
+    "preview": "tree/catalog/classic/42-polar-bear.png",
+    "loop": [
+      0,
+      0.8060663507109005,
+      0
+    ],
+    "size": [
+      1.1658766865730286,
+      1.8042274356608707,
+      0.839593380689621
+    ],
+    "scale": 0.36026500160270064,
+    "file": "42-polar-bear"
+  },
+  {
+    "id": "classic/penguin",
+    "style": "classic",
+    "label": "Penguin",
+    "asset": "tree/catalog/classic/43-penguin.glb",
+    "preview": "tree/catalog/classic/43-penguin.png",
+    "loop": [
+      0,
+      0.8540284360189574,
+      0
+    ],
+    "size": [
+      1.412322223186493,
+      1.8373459676642554,
+      0.9739592671394348
+    ],
+    "scale": 0.35377115221599725,
+    "file": "43-penguin"
+  },
+  {
+    "id": "classic/owl",
+    "style": "classic",
+    "label": "Owl",
+    "asset": "tree/catalog/classic/44-owl.glb",
+    "preview": "tree/catalog/classic/44-owl.png",
+    "loop": [
+      0,
+      0.7207582938388626,
+      0
+    ],
+    "size": [
+      1.399999976158142,
+      1.4865971542612355,
+      0.96599998742342
+    ],
+    "scale": 0.4372401750782427,
+    "file": "44-owl"
+  },
+  {
+    "id": "classic/rocking-horse",
+    "style": "classic",
+    "label": "Rocking Horse",
+    "asset": "tree/catalog/classic/45-rocking-horse.glb",
+    "preview": "tree/catalog/classic/45-rocking-horse.png",
+    "loop": [
+      0.6303317535545024,
+      0.6987677725118484,
+      0
+    ],
+    "size": [
+      1.6903498784820288,
+      2.0967505735316507,
+      0.5
+    ],
+    "scale": 0.3100034921679673,
+    "file": "45-rocking-horse"
+  },
+  {
+    "id": "classic/teddy-bear",
+    "style": "classic",
+    "label": "Teddy Bear",
+    "asset": "tree/catalog/classic/46-teddy-bear.glb",
+    "preview": "tree/catalog/classic/46-teddy-bear.png",
+    "loop": [
+      0,
+      0.8297630331753555,
+      0
+    ],
+    "size": [
+      1.3131700386125962,
+      1.81560190209139,
+      0.8200000150501727
+    ],
+    "scale": 0.3580079968253314,
+    "file": "46-teddy-bear"
+  },
+  {
+    "id": "classic/toy-soldier",
+    "style": "classic",
+    "label": "Toy Soldier",
+    "asset": "tree/catalog/classic/47-toy-soldier.glb",
+    "preview": "tree/catalog/classic/47-toy-soldier.png",
+    "loop": [
+      0,
+      1.045308056872038,
+      0
+    ],
+    "size": [
+      0.6400000017881393,
+      2.029687204386739,
+      0.5600000023841858
+    ],
+    "scale": 0.3202463899832263,
+    "file": "47-toy-soldier"
+  },
+  {
+    "id": "classic/drum",
+    "style": "classic",
+    "label": "Drum",
+    "asset": "tree/catalog/classic/48-drum.glb",
+    "preview": "tree/catalog/classic/48-drum.png",
+    "loop": [
+      0,
+      0.5927962085308057,
+      0
+    ],
+    "size": [
+      1.3600000143051147,
+      1.4985292605410514,
+      1.3600000143051147
+    ],
+    "scale": 0.4337586306224773,
+    "file": "48-drum"
+  },
+  {
+    "id": "classic/train",
+    "style": "classic",
+    "label": "Train",
+    "asset": "tree/catalog/classic/49-train.glb",
+    "preview": "tree/catalog/classic/49-train.png",
+    "loop": [
+      0.44786729857819907,
+      0.5981042654028437,
+      0
+    ],
+    "size": [
+      1.745,
+      1.4785782013049622,
+      1
+    ],
+    "scale": 0.37249283667621774,
+    "file": "49-train"
+  },
+  {
+    "id": "classic/tree-truck",
+    "style": "classic",
+    "label": "Tree Truck",
+    "asset": "tree/catalog/classic/50-tree-truck.glb",
+    "preview": "tree/catalog/classic/50-tree-truck.png",
+    "loop": [
+      0.5071090047393365,
+      0.8456872037914692,
+      0
+    ],
+    "size": [
+      1.7599999904632568,
+      1.9454575064747228,
+      0.8400000059604644
+    ],
+    "scale": 0.3341116410082049,
+    "file": "50-tree-truck"
+  },
+  {
+    "id": "classic/christmas-pickle",
+    "style": "classic",
+    "label": "Christmas Pickle",
+    "asset": "tree/catalog/classic/51-christmas-pickle.glb",
+    "preview": "tree/catalog/classic/51-christmas-pickle.png",
+    "loop": [
+      0,
+      0.8629383886255924,
+      0
+    ],
+    "size": [
+      0.635736420992074,
+      2.0187772503890695,
+      0.5523750787572269
+    ],
+    "scale": 0.3219770778944178,
+    "file": "51-christmas-pickle"
+  },
+  {
+    "id": "classic/acorn",
+    "style": "classic",
+    "label": "Acorn",
+    "asset": "tree/catalog/classic/52-acorn.glb",
+    "preview": "tree/catalog/classic/52-acorn.png",
+    "loop": [
+      0,
+      0.8398104265402844,
+      0
+    ],
+    "size": [
+      0.8199999928474426,
+      1.7702843874763539,
+      0.8199999928474426
+    ],
+    "scale": 0.3671726444622911,
+    "file": "52-acorn"
+  },
+  {
+    "id": "classic/holly-leaf",
+    "style": "classic",
+    "label": "Holly Leaf",
+    "asset": "tree/catalog/classic/53-holly-leaf.glb",
+    "preview": "tree/catalog/classic/53-holly-leaf.png",
+    "loop": [
+      -0.014218009478672994,
+      0.7071090047393365,
+      0
+    ],
+    "size": [
+      0.75079799487637,
+      1.281982021564966,
+      0.3194075807929039
+    ],
+    "scale": 0.50702739123168,
+    "file": "53-holly-leaf"
+  },
+  {
+    "id": "classic/poinsettia",
+    "style": "classic",
+    "label": "Poinsettia",
+    "asset": "tree/catalog/classic/54-poinsettia.glb",
+    "preview": "tree/catalog/classic/54-poinsettia.png",
+    "loop": [
+      0,
+      0.8303317535545024,
+      0
+    ],
+    "size": [
+      1.024112748962605,
+      1.2605186189929793,
+      0.5360000023543834
+    ],
+    "scale": 0.5156607686757385,
+    "file": "54-poinsettia"
+  },
+  {
+    "id": "classic/cross",
+    "style": "classic",
+    "label": "Cross",
+    "asset": "tree/catalog/classic/55-cross.glb",
+    "preview": "tree/catalog/classic/55-cross.png",
+    "loop": [
+      0,
+      0.8392417061611375,
+      0
+    ],
+    "size": [
+      0.9660000205039978,
+      1.8300805393143853,
+      0.2867014202475548
+    ],
+    "scale": 0.35517562535445224,
+    "file": "55-cross"
+  }
+]

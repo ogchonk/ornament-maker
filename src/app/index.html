@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self' blob:; base-uri 'none'; form-action 'none'">
 <title>Ornament maker</title>
 <meta name="description" content="Turn an SVG into a 3D Christmas ornament, free, right in your browser. Nothing is uploaded.">
 <link rel="canonical" href="https://robbychoate.com/tools/svg-christmas-ornament-maker/">
@@ -54,7 +54,8 @@
   <li style="--i:29;--c:#d9a441"></li>
 </ul>
 <header class="head"><h1 class="big">Ornament maker</h1><p class="tag">Turn any SVG into a 3D Christmas ornament.</p></header>
-<main class="tool">
+<nav class="tree-entry" aria-label="Choose a tool"><button type="button" id="tree-open">Decorate a tree</button></nav>
+<main class="tool" id="maker-tool">
 <section class="view" aria-label="Preview"><div class="frame">
 <div id="stage" tabindex="0" role="application" aria-label="Round bauble ornament. Arrow keys turn it, Home resets it."></div>
 <div class="turn" id="turn" role="group" aria-label="Turn the ornament"><button type="button" data-turn="0" aria-label="Reset view" title="Reset view"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
@@ -92,6 +93,17 @@
 </div>
 </section>
 </main>
+<section id="tree-tool" hidden aria-label="Tree decorator">
+<div class="tree-heading"><div><h2>Decorate your tree</h2><p id="tree-count">0 ornaments</p></div><div><button id="tree-maker" type="button">Make an ornament</button><button id="tree-view" type="button">View tree</button></div></div>
+<div class="tree-workspace">
+<section class="tree-preview" aria-label="Your Christmas tree"><div id="tree-stage" tabindex="0" role="application" aria-label="Decorated tree. Drag empty space or use arrow keys to turn. Plus and minus zoom; zero fits the tree. Tap an ornament to select it."></div><div class="tree-turn"><button id="tree-left" type="button">Turn left</button><span id="tree-orientation">Front · 0°</span><button id="tree-right" type="button">Turn right</button></div><div class="tree-zoom" role="group" aria-label="Zoom the tree"><button id="tree-zoom-out" type="button" aria-label="Zoom out">−</button><output id="tree-zoom-level" aria-label="Zoom level">100%</output><button id="tree-zoom-in" type="button" aria-label="Zoom in">+</button><button id="tree-fit" type="button">Fit tree</button></div></section>
+<aside class="tree-panel"><div class="tree-collection"><h3>Your ornament box</h3><div id="tree-styles" role="group" aria-label="Ornament collection"></div><div id="tree-catalog" aria-label="Choose an ornament"></div><button id="tree-custom" type="button">Hang my ornament</button></div>
+<p id="tree-message" role="status">Choose an ornament to begin.</p>
+<div id="tree-placement" hidden><label for="tree-anchor">Choose a branch</label><select id="tree-anchor"></select><div class="tree-actions"><button id="tree-hang" type="button">Hang here</button><button id="tree-cancel" type="button">Cancel</button></div></div>
+<div class="tree-edit"><label for="tree-placed">On your tree</label><select id="tree-placed"><option value="">Select an ornament</option></select><div class="tree-actions"><button id="tree-move" type="button">Move</button><button id="tree-reveal" type="button">Show on tree</button><button id="tree-remove" type="button">Remove</button><button id="tree-undo" type="button">Undo</button></div></div>
+<p id="tree-save-status" role="status">Your tree will save on this device</p>
+</aside></div>
+</section>
 </div>
 <section class="show" aria-labelledby="show-h"><div class="pinbox"><h2 id="show-h"><img src="site/merry-christmas.svg" alt="Merry Christmas" width="1240" height="610" decoding="async"></h2>
 <div class="fir-wrap"><div class="fir"><img class="fir-art" src="site/tree.svg" alt="" width="600" height="1020" decoding="async"><ul class="sky" aria-label="Ornaments made with Ornament maker"></ul></div></div></div></section>
