@@ -1,3 +1,4 @@
+import { setupDecorator } from './tree-decorator.js';
 import * as THREE from 'three';
 import { ArtError, readArt } from '../lib/art.js';
 import { glb } from '../lib/export.js';
@@ -296,3 +297,10 @@ for (const form of foot.querySelectorAll('form[data-connect]')) {
 
 // The page opens on the snowflake.
 start('snowflake');
+
+// The maker keeps its art/export state while the independent tree workspace is open.
+const decorator = setupDecorator({
+  getCustom: () => art && !loading ? { name: title(art.name) || 'Your ornament', data: { svgText: art.svgText, shape: chosen('make'), color: shade, shiny: chosen('finish') === 'shiny' } } : null,
+  showMaker: () => { $('maker-tool').hidden = false; $('tree-open').hidden = false; if (renderer) fitView(); $('maker-tool').scrollIntoView({ block: 'start' }); }
+});
+$('tree-open').addEventListener('click', () => { $('maker-tool').hidden = true; $('tree-open').hidden = true; decorator.open(); });
