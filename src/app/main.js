@@ -1,7 +1,6 @@
-import { setupDecorator } from './tree-decorator.js';
 import * as THREE from 'three';
+import { warmRenderer } from '../lib/renderer-warmup.js';
 import { ArtError, readArt } from '../lib/art.js';
-import { glb } from '../lib/export.js';
 import { downloadLine, fileName, title } from '../lib/names.js';
 import { dispose, ornament, reskin, SHAPES } from '../lib/shapes.js';
 import { blank, camera as makeCamera, light, POSE, surface } from '../lib/studio.js';
@@ -26,7 +25,9 @@ const named = (s) => `${s.label} ornament. Arrow keys turn it, Home resets it.`;
 // ---- the view. It draws only when something changed, and only while it is on screen ----
 let renderer, scene, camera, model, built, holder, frame = 0, seen = true, lost = false;
 const speed = { x: 0, y: 0 };
-let held = false;
+let held = false, renderReady = false;
+let preparation = null, compiling = false, pendingDress = false;
+let warmupAbort = new AbortController();
 const flat = Object.assign(document.createElement('img'), { id: 'flat', alt: 'Front view of the ornament', hidden: true });
 const why = document.createElement('p'); why.hidden = true;
 stage.append(flat, why);
@@ -36,6 +37,8 @@ function setUp() {
   if (!probe) throw new Error('WebGL 2 is not available');
   probe.getExtension('WEBGL_lose_context')?.loseContext();
   renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  // Production shader diagnostics force synchronous driver readbacks.
+  renderer.debug.checkShaderErrors = false;
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.domElement.setAttribute('aria-hidden', 'true');
   stage.prepend(renderer.domElement);
@@ -43,11 +46,12 @@ function setUp() {
   // The group turns about the middle of the ball; the holder lifts the whole ornament into the middle of the view.
   holder = new THREE.Group();
   model = ornament(SHAPES.bauble, blank()); built = SHAPES.bauble; model.rotation.set(...POSE); holder.add(model); scene.add(holder); lift();
-  renderer.domElement.addEventListener('webglcontextlost', (e) => { e.preventDefault(); lost = true; showFlat('The 3D view paused. It comes back by itself. The flat front view is shown meanwhile.'); });
+  renderer.domElement.addEventListener('webglcontextlost', (e) => { e.preventDefault(); lost = true; renderReady = false; warmupAbort.abort(); showFlat('The 3D view paused. It comes back by itself. The flat front view is shown meanwhile.'); });
   renderer.domElement.addEventListener('webglcontextrestored', () => {
     // The studio's lighting lives on the graphics card and has to be made again.
     scene.clear(); light(renderer, scene); scene.add(holder);
-    lost = false; hideFlat(); redraw();
+    lost = false; warmupAbort = new AbortController(); hideFlat();
+    if (art) void (preparation ?? Promise.resolve()).then(() => { dress(); return prepareView(); });
   });
   new ResizeObserver(fitView).observe(stage);
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; redraw(); }).observe(stage);
@@ -64,7 +68,7 @@ function fitView() {
 const redraw = () => { if (renderer && seen && !lost) frame ||= requestAnimationFrame(draw); };
 function draw() {
   frame = 0;
-  if (!seen || lost) return;
+  if (!seen || lost || !art || !renderReady) return;
   let more = false;
   if (!held && (Math.abs(speed.x) > 1e-4 || Math.abs(speed.y) > 1e-4)) { turn(speed.x, speed.y); speed.x *= 0.94; speed.y *= 0.94; more = true; }
   renderer.render(scene, camera);
@@ -120,6 +124,9 @@ let art = null, shade = '#ffffff', latest = 0, loading = false, exporting = fals
 const color = $('color');
 
 function dress() {
+  // Three's async compiler retains the current materials until it resolves.
+  // Queue the newest choice rather than disposing materials underneath it.
+  if (compiling) { pendingDress = true; refreshFlat(); words(); return; }
   if (model) {
     if (built === shape()) reskin(model, surface(art, shade, chosen('finish'), shape()));
     else {
@@ -132,6 +139,27 @@ function dress() {
     }
   }
   refreshFlat(); words(); redraw();
+}
+
+/** Compile current materials without blocking first draw on driver status reads. */
+function prepareView() {
+  if (preparation) return preparation;
+  preparation = (async () => {
+    do {
+      pendingDress = false; compiling = true;
+      let ready = false;
+      try { ready = await warmRenderer(renderer, scene, camera, warmupAbort.signal); }
+      catch (error) { console.warn('Shader warmup failed; using normal rendering.', error); ready = !lost; }
+      finally { compiling = false; }
+      if (!ready) return;
+      if (pendingDress) dress();
+    } while (pendingDress);
+    renderReady = true; redraw();
+    // The scheduled draw runs before this callback. Readiness is not just a
+    // resolved compiler promise; visible artwork has had its first frame.
+    await new Promise(requestAnimationFrame);
+  })().finally(() => { preparation = null; });
+  return preparation;
 }
 
 /** Everything on the page that depends on what is being made. */
@@ -154,6 +182,10 @@ async function load(file, starter = null) {
     for (const b of starters) b.setAttribute('aria-pressed', String(b.dataset.svg === starter));
     $('made').hidden = false;
     dress();
+    if (renderer && !renderReady) {
+      await prepareView();
+      if (mine !== latest) return;
+    }
   } catch (e) {
     if (mine !== latest) return;
     $('error').textContent = e instanceof ArtError ? e.message : 'Something went wrong with this file. Try another SVG.';
@@ -199,7 +231,7 @@ const keep = (button, ext, make) => button.addEventListener('click', async () =>
   if (document.activeElement === document.body || document.activeElement === button) button.focus();
 });
 keep($('svg'), 'svg', async (a, c, f, s) => new Blob([vector(a, c, s)], { type: 'image/svg+xml' }));
-keep($('glb'), 'glb', glb);
+keep($('glb'), 'glb', async (...args) => (await import('../lib/export.js')).glb(...args));
 
 try { setUp(); } catch (e) {
   console.warn(e);
@@ -299,8 +331,21 @@ for (const form of foot.querySelectorAll('form[data-connect]')) {
 start('snowflake');
 
 // The maker keeps its art/export state while the independent tree workspace is open.
-const decorator = setupDecorator({
+let decorator, openingTree = false;
+const decoratorOptions = {
   getCustom: () => art && !loading ? { name: title(art.name) || 'Your ornament', data: { svgText: art.svgText, shape: chosen('make'), color: shade, shiny: chosen('finish') === 'shiny' } } : null,
   showMaker: () => { $('maker-tool').hidden = false; $('tree-open').hidden = false; if (renderer) fitView(); $('maker-tool').scrollIntoView({ block: 'start' }); }
+};
+$('tree-open').addEventListener('click', async () => {
+  if (openingTree) return;
+  openingTree = true; $('tree-open').disabled = true; $('tree-open').setAttribute('aria-busy', 'true');
+  try {
+    decorator ??= (await import('./tree-decorator.js')).setupDecorator(decoratorOptions);
+    $('maker-tool').hidden = true; $('tree-open').hidden = true; decorator.open();
+  } catch (error) {
+    $('error').textContent = 'The tree could not open. Check your connection and try again.';
+    console.error(error);
+  } finally {
+    openingTree = false; $('tree-open').disabled = false; $('tree-open').removeAttribute('aria-busy');
+  }
 });
-$('tree-open').addEventListener('click', () => { $('maker-tool').hidden = true; $('tree-open').hidden = true; decorator.open(); });

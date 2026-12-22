@@ -18,6 +18,6 @@ for (const item of CATALOG) {
   cpSync(`${source}/${item.file}.png`, `${dist}/${item.preview}`);
 }
 await build({
-  entryPoints: [`${root}src/app/main.js`, `${root}src/app/style.css`], outdir: dist, bundle: true, minify: true, format: 'esm', target: 'es2022',
+  entryPoints: [`${root}src/app/main.js`, `${root}src/app/style.css`], outdir: dist, bundle: true, splitting: true, chunkNames: 'chunks/[name]-[hash]', minify: true, format: 'esm', target: 'es2022',
   loader: { '.svg': 'text', '.woff2': 'file' }, assetNames: '[name]', legalComments: 'linked', logLevel: 'info',
 });
